@@ -56,7 +56,7 @@ export function Header() {
             {navLinks.map((link) => (
               <Button key={link.href} variant="ghost" asChild className={cn(
                 pathname === link.href ? 'text-accent font-semibold' : 'text-foreground',
-                'hover:text-accent'
+                'hover:text-white'
               )}>
                 <Link href={link.href}>{translatedLinks[link.labelKey as keyof typeof translatedLinks]}</Link>
               </Button>
