@@ -8,17 +8,17 @@ body {
 
 @layer base {
   :root {
-    --background: 216 80% 90%;
+    --background: 0 0% 100%;
     --foreground: 224 55% 22%;
-    --card: 216 80% 92%;
+    --card: 240 4.8% 95.9%;
     --card-foreground: 224 55% 22%;
-    --popover: 216 80% 92%;
+    --popover: 0 0% 100%;
     --popover-foreground: 224 55% 22%;
     --primary: 224 55% 22%;
     --primary-foreground: 0 0% 98%;
-    --secondary: 216 80% 85%;
+    --secondary: 240 4.8% 95.9%;
     --secondary-foreground: 224 55% 22%;
-    --muted: 216 80% 88%;
+    --muted: 240 4.8% 95.9%;
     --muted-foreground: 224 55% 35%;
     --accent: 188 58% 53%;
     --accent-foreground: 224 55% 22%;
