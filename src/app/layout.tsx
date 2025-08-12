@@ -5,12 +5,25 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster";
 import { cn } from '@/lib/utils';
+import { Inter, Vazirmatn } from 'next/font/google';
 
 export const metadata: Metadata = {
   title: 'SterilGuard Solutions | Advanced Sterilization Autoclaves',
   description: 'Leading manufacturer of medical and industrial sterilization autoclaves. Offering high-quality, reliable solutions with comprehensive after-sales service.',
   keywords: ['autoclave', 'sterilization', 'medical equipment', 'industrial autoclave', 'Rassem Company'],
 };
+
+const inter = Inter({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-inter',
+});
+
+const vazirmatn = Vazirmatn({
+  subsets: ['arabic'],
+  display: 'swap',
+  variable: '--font-vazirmatn',
+});
 
 export default function RootLayout({
   children,
@@ -19,12 +32,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
-      </head>
-      <body className={cn("font-body antialiased bg-background text-foreground")}>
+      <body className={cn("font-body antialiased bg-background text-foreground", inter.variable, vazirmatn.variable)}>
         <LanguageProvider>
           <div className="flex flex-col min-h-screen">
             <Header />

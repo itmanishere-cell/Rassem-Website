@@ -20,6 +20,13 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     // This effect runs on the client after hydration
     document.documentElement.lang = language;
     document.documentElement.dir = language === 'fa' ? 'rtl' : 'ltr';
+    if (language === 'fa') {
+      document.body.classList.add('font-persian');
+      document.body.classList.remove('font-body');
+    } else {
+      document.body.classList.add('font-body');
+      document.body.classList.remove('font-persian');
+    }
   }, [language]);
 
   const toggleLanguage = () => {
