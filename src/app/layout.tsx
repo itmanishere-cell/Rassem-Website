@@ -5,7 +5,7 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster";
 import { cn } from '@/lib/utils';
-import { Inter, Vazirmatn } from 'next/font/google';
+import { Vazirmatn } from 'next/font/google';
 
 export const metadata: Metadata = {
   title: 'SterilGuard Solutions | Advanced Sterilization Autoclaves',
@@ -13,14 +13,8 @@ export const metadata: Metadata = {
   keywords: ['autoclave', 'sterilization', 'medical equipment', 'industrial autoclave', 'Rassem Company'],
 };
 
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-  variable: '--font-inter',
-});
-
 const vazirmatn = Vazirmatn({
-  subsets: ['arabic'],
+  subsets: ['latin', 'arabic'],
   display: 'swap',
   variable: '--font-vazirmatn',
 });
@@ -32,7 +26,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={cn("font-body antialiased bg-background text-foreground", inter.variable, vazirmatn.variable)}>
+      <body className={cn("font-body antialiased bg-background text-foreground", vazirmatn.variable)}>
         <LanguageProvider>
           <div className="flex flex-col min-h-screen">
             <Header />
