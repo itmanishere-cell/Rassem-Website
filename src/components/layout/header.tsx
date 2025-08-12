@@ -6,41 +6,25 @@ import { usePathname } from 'next/navigation';
 import { useLanguage } from '@/context/language-context';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
-import { Menu, X, ShieldCheck, Languages } from 'lucide-react';
+import { Menu, ShieldCheck, Languages } from 'lucide-react';
 import { cn } from '@/lib/utils';
+import { siteContent } from '@/content/site-content';
 
-const navTranslations = {
-  en: {
-    home: 'Home',
-    about: 'About Us',
-    contact: 'Contact Us',
-    service: 'Service',
-  },
-  fa: {
-    home: 'خانه',
-    about: 'درباره ما',
-    contact: 'تماس با ما',
-    service: 'خدمات',
-  },
-};
+const navLinks = [
+  { href: '/', labelKey: 'home' },
+  { href: '/about', labelKey: 'about' },
+  { href: '/service', labelKey: 'service' },
+  { href: '/contact', labelKey: 'contact' },
+];
 
 export function Header() {
-  const { language, toggleLanguage, t } = useLanguage();
+  const { language, toggleLanguage } = useLanguage();
   const pathname = usePathname();
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
-
-  const navLinks = [
-    { href: '/', labelKey: 'home' },
-    { href: '/about', labelKey: 'about' },
-    { href: '/service', labelKey: 'service' },
-    { href: '/contact', labelKey: 'contact' },
-  ];
-
-  const translatedLinks = {
-      home: t({ en: 'Home', fa: 'خانه' }),
-      about: t({ en: 'About Us', fa: 'درباره ما' }),
-      service: t({ en: 'After-Sales Service', fa: 'خدمات پس از فروش' }),
-      contact: t({ en: 'Contact Us', fa: 'تماس با ما' }),
+  const content = siteContent.header[language];
+  
+  const getLabel = (key: string) => {
+    return content.navLinks[key as keyof typeof content.navLinks];
   }
 
   return (
@@ -49,7 +33,7 @@ export function Header() {
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2 text-primary hover:text-accent transition-colors">
             <ShieldCheck className="w-8 h-8" />
-            <span className="text-xl font-bold">SterilGuard</span>
+            <span className="text-xl font-bold">{content.brand}</span>
           </Link>
           
           <nav className="hidden md:flex items-center space-x-1 rtl:space-x-reverse">
@@ -58,7 +42,7 @@ export function Header() {
                 pathname === link.href ? 'text-accent font-semibold' : 'text-foreground',
                 'hover:text-white'
               )}>
-                <Link href={link.href}>{translatedLinks[link.labelKey as keyof typeof translatedLinks]}</Link>
+                <Link href={link.href}>{getLabel(link.labelKey)}</Link>
               </Button>
             ))}
           </nav>
@@ -86,8 +70,9 @@ export function Header() {
                                 pathname === link.href ? 'text-accent font-semibold' : 'text-foreground',
                                 'hover:text-accent transition-colors'
                                 )}
+                                onClick={() => setMobileMenuOpen(false)}
                             >
-                                {translatedLinks[link.labelKey as keyof typeof translatedLinks]}
+                                {getLabel(link.labelKey)}
                             </Link>
                         </SheetClose>
                     ))}

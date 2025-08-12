@@ -1,8 +1,15 @@
+'use client';
+
 import Link from 'next/link';
 import { ShieldCheck, Phone, Mail, MapPin } from 'lucide-react';
+import { useLanguage } from '@/context/language-context';
+import { siteContent } from '@/content/site-content';
 
 export function Footer() {
   const year = new Date().getFullYear();
+  const { language } = useLanguage();
+  const content = siteContent.footer[language];
+  const commonContent = siteContent.footer.common;
 
   return (
     <footer className="bg-primary text-primary-foreground">
@@ -11,42 +18,44 @@ export function Footer() {
           <div className="flex flex-col items-center md:items-start">
             <Link href="/" className="flex items-center gap-2 mb-4 hover:opacity-80 transition-opacity">
               <ShieldCheck className="w-8 h-8" />
-              <span className="text-xl font-bold">SterilGuard Solutions</span>
+              <span className="text-xl font-bold">{content.brand}</span>
             </Link>
             <p className="text-sm text-primary-foreground/70">
-              Advanced Sterilization Autoclaves for Medical & Industrial Use.
+              {content.slogan}
             </p>
           </div>
           
           <div>
-            <h3 className="font-semibold mb-4">Contact Info</h3>
+            <h3 className="font-semibold mb-4">{content.contactInfo.title}</h3>
             <ul className="space-y-2 text-sm text-primary-foreground/70">
               <li className="flex items-center justify-center md:justify-start gap-2">
                 <MapPin className="w-4 h-4" />
-                <span>123 Industrial Ave, Tech City, Iran</span>
+                <span>{content.contactInfo.address}</span>
               </li>
               <li className="flex items-center justify-center md:justify-start gap-2">
                 <Phone className="w-4 h-4" />
-                <a href="tel:+982188888888" className="hover:underline">+98 21 8888 8888</a>
+                <a href={`tel:${commonContent.phone}`} className="hover:underline">{content.contactInfo.phone}</a>
               </li>
               <li className="flex items-center justify-center md:justify-start gap-2">
                 <Mail className="w-4 h-4" />
-                <a href="mailto:info@sterilguardsolutions.com" className="hover:underline">info@sterilguardsolutions.com</a>
+                <a href={`mailto:${commonContent.email}`} className="hover:underline">{content.contactInfo.email}</a>
               </li>
             </ul>
           </div>
           
           <div>
-            <h3 className="font-semibold mb-4">Quick Links</h3>
+            <h3 className="font-semibold mb-4">{content.quickLinks.title}</h3>
             <ul className="space-y-2 text-sm text-primary-foreground/70">
-              <li><Link href="/about" className="hover:underline">About Us</Link></li>
-              <li><Link href="/service" className="hover:underline">After-Sales Service</Link></li>
-              <li><Link href="/contact" className="hover:underline">Contact Us</Link></li>
+              {content.quickLinks.links.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="hover:underline">{link.label}</Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
         <div className="mt-8 pt-8 border-t border-primary-foreground/20 text-center text-sm text-primary-foreground/70">
-          <p>&copy; {year} SterilGuard Solutions. All Rights Reserved.</p>
+          <p>{content.copyright.replace('{year}', year.toString())}</p>
         </div>
       </div>
     </footer>

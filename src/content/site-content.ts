@@ -1,6 +1,70 @@
 import { Award, Wrench, Microscope, ShieldCheck, HeartPulse } from 'lucide-react';
 
 export const siteContent = {
+  header: {
+    en: {
+      brand: 'SterilGuard',
+      navLinks: {
+        home: 'Home',
+        about: 'About Us',
+        service: 'Service',
+        contact: 'Contact Us',
+      },
+    },
+    fa: {
+      brand: 'استریل‌گارد',
+      navLinks: {
+        home: 'خانه',
+        about: 'درباره ما',
+        service: 'خدمات',
+        contact: 'تماس با ما',
+      },
+    },
+  },
+  footer: {
+    en: {
+      brand: 'SterilGuard Solutions',
+      slogan: 'Advanced Sterilization Autoclaves for Medical & Industrial Use.',
+      contactInfo: {
+        title: 'Contact Info',
+        address: '123 Industrial Ave, Tech City, Iran',
+        phone: '+98 21 8888 8888',
+        email: 'info@sterilguardsolutions.com',
+      },
+      quickLinks: {
+        title: 'Quick Links',
+        links: [
+          { href: '/about', label: 'About Us' },
+          { href: '/service', label: 'After-Sales Service' },
+          { href: '/contact', label: 'Contact Us' },
+        ],
+      },
+      copyright: '© {year} SterilGuard Solutions. All Rights Reserved.',
+    },
+    fa: {
+      brand: 'استریل‌گارد سولوشنز',
+      slogan: 'اتوکلاوهای استریلیزاسیون پیشرفته برای مصارف پزشکی و صنعتی.',
+      contactInfo: {
+        title: 'اطلاعات تماس',
+        address: 'خیابان صنعتی ۱۲۳، شهرک فناوری، ایران',
+        phone: '۸۸۸۸ ۸۸۸۸ - ۰۲۱',
+        email: 'info@sterilguardsolutions.com',
+      },
+      quickLinks: {
+        title: 'لینک‌های سریع',
+        links: [
+          { href: '/about', label: 'درباره ما' },
+          { href: '/service', label: 'خدمات پس از فروش' },
+          { href: '/contact', label: 'تماس با ما' },
+        ],
+      },
+      copyright: '© {year} استریل‌گارد سولوشنز. تمام حقوق محفوظ است.',
+    },
+    common: {
+      phone: '+982188888888',
+      email: 'info@sterilguardsolutions.com',
+    }
+  },
   home: {
     hero: {
       en: {
