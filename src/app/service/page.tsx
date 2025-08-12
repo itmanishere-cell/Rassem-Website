@@ -1,3 +1,5 @@
+'use client';
+
 import { ServiceForm } from '@/components/service/service-form';
 import { useLanguage } from '@/context/language-context';
 import { Wrench, ShieldCheck, HeartPulse } from 'lucide-react';
@@ -52,13 +54,12 @@ const translations = {
 };
 
 
-export const metadata: Metadata = {
-    title: translations.en.title,
-    description: translations.en.description,
-};
+// export const metadata: Metadata = {
+//     title: translations.en.title,
+//     description: translations.en.description,
+// };
 
-function LanguageContent() {
-    'use client'
+export default function ServicePage() {
     const { t } = useLanguage();
 
     return (
@@ -93,8 +94,4 @@ function LanguageContent() {
             </div>
         </div>
     );
-}
-
-export default function ServicePage() {
-  return <LanguageContent />;
 }

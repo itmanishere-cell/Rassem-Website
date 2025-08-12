@@ -1,3 +1,5 @@
+'use client'
+
 import { ContactForm } from '@/components/contact/contact-form';
 import { Map } from '@/components/contact/map';
 import { useLanguage } from '@/context/language-context';
@@ -25,13 +27,12 @@ const translations = {
     }
 }
 
-export const metadata: Metadata = {
-    title: translations.en.title,
-    description: translations.en.description,
-};
+// export const metadata: Metadata = {
+//     title: translations.en.title,
+//     description: translations.en.description,
+// };
 
-function LanguageContent() {
-    'use client'
+export default function ContactPage() {
     const { t } = useLanguage();
 
     return (
@@ -70,9 +71,4 @@ function LanguageContent() {
             </div>
         </div>
     );
-}
-
-
-export default function ContactPage() {
-    return <LanguageContent />
 }

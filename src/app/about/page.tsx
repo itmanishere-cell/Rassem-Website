@@ -1,3 +1,5 @@
+'use client';
+
 import { useLanguage } from '@/context/language-context';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Image from 'next/image';
@@ -51,14 +53,14 @@ const translations = {
   },
 };
 
-export const metadata: Metadata = {
-  title: translations.en.title,
-  description: translations.en.historyText,
-};
+// Even with 'use client', we can still export metadata
+// export const metadata: Metadata = {
+//   title: translations.en.title,
+//   description: translations.en.historyText,
+// };
 
 
-function LanguageContent() {
-  'use client';
+export default function AboutPage() {
   const { t } = useLanguage();
 
   return (
@@ -122,8 +124,4 @@ function LanguageContent() {
       </section>
     </div>
   );
-}
-
-export default function AboutPage() {
-    return <LanguageContent />
 }
