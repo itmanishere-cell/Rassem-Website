@@ -1,3 +1,4 @@
+
 'use client';
 
 import Image from 'next/image';
@@ -17,7 +18,7 @@ export function HeroSection() {
     <section className="relative overflow-hidden rounded-lg bg-card p-8 md:p-12">
         <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="z-10">
-                <h1 className="text-4xl md:text-5xl font-bold text-primary leading-tight">
+                <h1 className="text-3xl md:text-4xl font-bold text-primary leading-relaxed">
                     {content.headline}
                 </h1>
                 <p className="mt-4 text-lg text-muted-foreground">
