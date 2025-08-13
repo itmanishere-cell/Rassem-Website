@@ -39,7 +39,7 @@ export function HeroSection() {
                     </Button>
                 </div>
             </div>
-            <div className="relative w-full h-[400px]">
+            <div className="relative w-full h-[350px]">
                 <Image
                     src={translations.image.src}
                     data-ai-hint={translations.image.hint}
