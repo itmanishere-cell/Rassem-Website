@@ -273,7 +273,7 @@ export const siteContent = {
         {
           id: '1',
           name: 'AutoClav Onyx 8.0',
-          description: 'This is a placeholder description. Please edit it in `src/content/site-content.ts`.',
+          description: 'The autoclave sterilizes medical instruments and equipment using high-pressure steam, ensuring complete elimination of bacteria, viruses, and spores. It is essential for maintaining hygiene and safety in hospitals and clinics.',
           image: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755077666/Onyx_hhkspz.jpg',
           hint: 'autoclave product',
           features: [
@@ -379,7 +379,7 @@ It also meets all the required safety standards.`,
         {
           id: '1',
           name: 'اتوکلاو اونیکس ۸.۰',
-          description: 'این یک توضیح جایگزین است. لطفاً آن را در `src/content/site-content.ts` ویرایش کنید.',
+          description: 'اتوکلاو با استفاده از بخار فشار قوی ابزارها و تجهیزات پزشکی را استریل می‌کند و از بین رفتن کامل باکتری‌ها، ویروس‌ها و اسپورها را تضمین می‌کند. این دستگاه برای حفظ بهداشت و ایمنی در بیمارستان‌ها و کلینیک‌ها ضروری است.',
           image: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755077666/Onyx_hhkspz.jpg',
           hint: 'autoclave product',
           features: [

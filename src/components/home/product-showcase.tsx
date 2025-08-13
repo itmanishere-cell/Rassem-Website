@@ -14,7 +14,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { siteContent } from '@/content/site-content';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, ArrowLeft } from 'lucide-react';
 
 
 const translations = siteContent.products;
@@ -28,6 +28,7 @@ export function ProductShowcase() {
   const { language } = useLanguage();
   const content = translations[language];
   const buttonText = buttonTranslations[language];
+  const ArrowIcon = language === 'fa' ? ArrowLeft : ArrowRight;
 
   return (
     <section id="products" className="w-full">
@@ -62,7 +63,7 @@ export function ProductShowcase() {
                     <Button asChild className="mt-4 group/button">
                       <Link href={`/products/${product.id}`}>
                         {buttonText}
-                        <ArrowRight className="ms-2 h-4 w-4 transition-transform duration-300 group-hover/button:translate-x-1 rtl:group-hover/button:-translate-x-1" />
+                        <ArrowIcon className="ms-2 h-4 w-4 transition-transform duration-300 group-hover/button:translate-x-1 rtl:group-hover/button:-translate-x-1" />
                       </Link>
                     </Button>
                   </CardContent>
@@ -71,8 +72,8 @@ export function ProductShowcase() {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className="ms-8" />
-        <CarouselNext className="me-8" />
+        <CarouselPrevious className="start-8" />
+        <CarouselNext className="end-8" />
       </Carousel>
     </section>
   );
