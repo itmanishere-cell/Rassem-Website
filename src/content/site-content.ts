@@ -139,7 +139,29 @@ export const siteContent = {
         description: 'تیم ما آماده است تا به شما در یافتن بهترین راه‌حل استریلیزاسیون برای نیازهایتان کمک کند. برای مشاوره یا دریافت پیش‌فاکتور همین امروز با ما تماس بگیرید.',
         buttonText: 'اکنون تماس بگیرید'
       }
-    }
+    },
+    socialSection: {
+      en: {
+        title: 'Follow Us on Social Media',
+        description: 'Stay up to date with our latest news, products, and innovations by following us on our social channels.',
+        links: {
+          instagram: 'https://instagram.com',
+          linkedin: 'https://linkedin.com',
+          telegram: 'https://telegram.org',
+          whatsapp: 'https://whatsapp.com',
+        },
+      },
+      fa: {
+        title: 'ما را در شبکه‌های اجتماعی دنبال کنید',
+        description: 'با دنبال کردن ما در شبکه‌های اجتماعی، از آخرین اخبار، محصولات و نوآوری‌های ما مطلع شوید.',
+        links: {
+          instagram: 'https://instagram.com',
+          linkedin: 'https://linkedin.com',
+          telegram: 'https://telegram.org',
+          whatsapp: 'https://whatsapp.com',
+        },
+      },
+    },
   },
   about: {
     en: {

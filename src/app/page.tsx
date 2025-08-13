@@ -2,6 +2,7 @@ import { HeroSection } from '@/components/home/hero-section';
 import { ProductShowcase } from '@/components/home/product-showcase';
 import { CompanyHighlights } from '@/components/home/company-highlights';
 import { HomeCta } from '@/components/home/home-cta';
+import { SocialSection } from '@/components/home/social-section';
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <HeroSection />
       <ProductShowcase />
       <CompanyHighlights />
+      <SocialSection />
       <HomeCta />
     </div>
   );
