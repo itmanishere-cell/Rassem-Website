@@ -5,14 +5,17 @@
 import Image from 'next/image';
 import { useLanguage } from '@/context/language-context';
 import { siteContent } from '@/content/site-content';
-import { notFound } from 'next/navigation';
+import { notFound, useParams } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowLeft, CheckCircle, Thermometer, Zap, Lock, Package, Droplets, User, Power, Wind, Cpu, HardDrive, TestTube2, AlertTriangle, Layers } from 'lucide-react';
 
-export default function ProductDetailPage({ params }: { params: { slug: string } }) {
+export default function ProductDetailPage() {
+  const params = useParams();
   const { language } = useLanguage();
-  const product = siteContent.products[language].products.find(p => p.id === params.slug);
+  const slug = Array.isArray(params.slug) ? params.slug[0] : params.slug;
+  const product = siteContent.products[language].products.find(p => p.id === slug);
+
 
   if (!product) {
     notFound();
@@ -32,7 +35,7 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
     "SD Card slot": HardDrive,
     "Auto Test system": TestTube2,
     "Operable without an operator present": User,
-    "Chamber heats up immediately": Power,
+    "Chamber heats up immediately after switching on": Power,
     "Operator recognition system": User,
     "Very low power consumption": Power,
     "New cooling system": Wind,
