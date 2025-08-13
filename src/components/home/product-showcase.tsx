@@ -55,7 +55,7 @@ export function ProductShowcase() {
                           className="object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                   </div>
-                  <CardContent className="flex flex-col items-center justify-between p-6 text-center w-full flex-grow">
+                  <CardContent className="flex flex-col items-center justify-between p-6 text-center w-full">
                     <div className='w-full'>
                         <h3 className="font-semibold text-lg text-primary">{product.name}</h3>
                         <p className="text-muted-foreground text-sm mt-2 line-clamp-3 h-[60px]">{product.description}</p>
