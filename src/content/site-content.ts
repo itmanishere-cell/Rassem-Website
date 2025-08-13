@@ -42,7 +42,7 @@ export const siteContent = {
           { href: '/contact', label: 'Contact Us' },
         ],
       },
-      copyright: '© {year} SterilGuard Solutions. All Rights Reserved.',
+      copyright: '© {year} SterilGuard Solutions. All Rights Reserved. | V.01 Beta',
     },
     fa: {
       brand: 'استریل‌گارد سولوشنز',
@@ -61,7 +61,7 @@ export const siteContent = {
           { href: '/contact', label: 'تماس با ما' },
         ],
       },
-      copyright: '© {year} استریل‌گارد سولوشنز. تمام حقوق محفوظ است.',
+      copyright: '© {year} استریل‌گارد سولوشنز. تمام حقوق محفوظ است. | نسخه V.01 Beta',
     },
     common: {
       phone: '+982188888888',
