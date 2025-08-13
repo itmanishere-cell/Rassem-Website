@@ -11,6 +11,7 @@ import { Menu, Languages } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { siteContent } from '@/content/site-content';
 import Image from 'next/image';
+import { useHydration } from '@/hooks/use-hydration';
 
 const navLinks = [
   { href: '/', labelKey: 'home' },
@@ -25,6 +26,7 @@ export function Header() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setMobileMenuOpen] = useState(false);
   const content = siteContent.header[language];
+  const isHydrated = useHydration();
   
   const getLabel = (key: string) => {
     return content.navLinks[key as keyof typeof content.navLinks];
@@ -38,7 +40,7 @@ export function Header() {
             <Image src={siteContent.common.logoUrl} alt="brand logo" width={170} height={50} priority className="h-[50px] w-auto"/>
           </Link>
           
-          <nav className="hidden md:flex items-center space-x-1 rtl:space-x-reverse">
+          {isHydrated && <nav className="hidden md:flex items-center space-x-1 rtl:space-x-reverse">
             {navLinks.map((link) => (
               <Button key={link.href} variant="ghost" asChild className={cn(
                 pathname === link.href ? 'text-accent font-semibold' : 'text-foreground'
@@ -46,15 +48,15 @@ export function Header() {
                 <Link href={link.href}>{getLabel(link.labelKey)}</Link>
               </Button>
             ))}
-          </nav>
+          </nav>}
 
           <div className="flex items-center gap-2">
-            <Button variant="outline" size="icon" onClick={toggleLanguage} aria-label="Toggle Language">
+            {isHydrated && <Button variant="outline" size="icon" onClick={toggleLanguage} aria-label="Toggle Language">
                 <Languages className="h-5 w-5"/>
-            </Button>
+            </Button>}
             
             <div className="md:hidden">
-              <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
+            {isHydrated &&  <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
                 <SheetTrigger asChild>
                   <Button variant="ghost" size="icon">
                     <Menu className="h-6 w-6" />
@@ -79,7 +81,7 @@ export function Header() {
                     ))}
                   </div>
                 </SheetContent>
-              </Sheet>
+              </Sheet>}
             </div>
           </div>
         </div>

@@ -6,12 +6,18 @@ import { Phone, Mail, MapPin } from 'lucide-react';
 import { useLanguage } from '@/context/language-context';
 import { siteContent } from '@/content/site-content';
 import Image from 'next/image';
+import { useHydration } from '@/hooks/use-hydration';
 
 export function Footer() {
   const year = new Date().getFullYear();
   const { language } = useLanguage();
+  const isHydrated = useHydration();
   const content = siteContent.footer[language];
   const commonContent = siteContent.footer.common;
+
+  if (!isHydrated) {
+    return null;
+  }
 
   return (
     <footer className="bg-primary text-primary-foreground">
