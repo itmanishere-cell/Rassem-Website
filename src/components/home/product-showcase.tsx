@@ -44,7 +44,7 @@ export function ProductShowcase() {
         <CarouselContent>
           {content.products.slice(0, 6).map((product, index) => (
             <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-              <div className="p-2 h-full">
+              <div className="p-2">
                 <Card className="overflow-hidden group flex flex-col h-full">
                   <div className="relative w-full h-60">
                       <Image
@@ -63,7 +63,7 @@ export function ProductShowcase() {
                     <Button asChild className="mt-4 group/button">
                       <Link href={`/products/${product.id}`}>
                         {buttonText}
-                        <ArrowIcon className="ms-2 h-4 w-4 transition-transform duration-300 group-hover/button:translate-x-1 rtl:group-hover/button:-translate-x-1" />
+                        <ArrowIcon className="ms-2 h-4 w-4 transition-transform duration-300 rtl:group-hover/button:-translate-x-1 group-hover/button:translate-x-1" />
                       </Link>
                     </Button>
                   </CardContent>
