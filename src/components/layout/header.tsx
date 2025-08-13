@@ -12,6 +12,7 @@ import { siteContent } from '@/content/site-content';
 
 const navLinks = [
   { href: '/', labelKey: 'home' },
+  { href: '/products', labelKey: 'products' },
   { href: '/about', labelKey: 'about' },
   { href: '/service', labelKey: 'service' },
   { href: '/contact', labelKey: 'contact' },

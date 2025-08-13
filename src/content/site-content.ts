@@ -3,9 +3,10 @@ import { Award, Wrench, Microscope, ShieldCheck, HeartPulse } from 'lucide-react
 export const siteContent = {
   header: {
     en: {
-      brand: 'SterilGuard',
+      brand: 'RaSSem',
       navLinks: {
-        home: 'Home',
+        home: 'Rassem',
+        products: 'Products',
         about: 'About Us',
         service: 'Service',
         contact: 'Contact Us',
@@ -15,6 +16,7 @@ export const siteContent = {
       brand: 'استریل‌گارد',
       navLinks: {
         home: 'خانه',
+        products: 'محصولات',
         about: 'درباره ما',
         service: 'خدمات',
         contact: 'تماس با ما',
@@ -200,4 +202,28 @@ export const siteContent = {
         email: 'info@sterilguardsolutions.com'
     }
   },
+  products: {
+    en: {
+      title: 'Our Products',
+      description: 'Browse our range of high-quality sterilization autoclaves.',
+      products: Array.from({ length: 10 }, (_, i) => ({
+        id: `${i + 1}`,
+        name: `Product Model SG-${(i + 1) * 100}`,
+        description: `This is a detailed description for Product Model SG-${(i + 1) * 100}. It is designed for maximum efficiency and reliability, meeting all the required safety standards.`,
+        image: 'https://placehold.co/800x600.png',
+        hint: 'autoclave product',
+      })),
+    },
+    fa: {
+      title: 'محصولات ما',
+      description: 'مجموعه اتوکلاوهای استریلیزاسیون با کیفیت بالا را بررسی کنید.',
+      products: Array.from({ length: 10 }, (_, i) => ({
+        id: `${i + 1}`,
+        name: `محصول مدل SG-${(i + 1) * 100}`,
+        description: `این توضیحات دقیقی برای محصول مدل SG-${(i + 1) * 100} است. این دستگاه برای حداکثر کارایی و قابلیت اطمینان طراحی شده و تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.`,
+        image: 'https://placehold.co/800x600.png',
+        hint: 'autoclave product',
+      })),
+    },
+  }
 };
