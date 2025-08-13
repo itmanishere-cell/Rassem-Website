@@ -12,17 +12,14 @@ import { cn } from '@/lib/utils';
 const translations = siteContent.home.hero;
 
 export function HeroSection() {
-  const { t, language } = useLanguage();
+  const { language } = useLanguage();
   const content = translations[language];
 
   return (
     <section className="relative overflow-hidden rounded-lg bg-card p-8 md:p-12">
         <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="z-10">
-                <h1 className={cn(
-                    "font-bold text-primary leading-relaxed",
-                    language === 'fa' ? 'text-2xl md:text-3xl' : 'text-3xl md:text-4xl'
-                )}>
+                <h1 className="text-3xl md:text-4xl font-bold text-primary leading-relaxed">
                     {content.headline}
                 </h1>
                 <p className="mt-4 text-lg text-muted-foreground">

@@ -72,7 +72,7 @@ export const siteContent = {
     hero: {
       en: {
         headline: 'Advanced Sterilization for Ultimate Safety',
-        subheadline: 'Providing state-of-the-art medical and industrial autoclaves, engineered for reliability and performance.',
+        subheadline: 'Rasm: Leading medical and dental equipment with global quality and reliable service',
         cta_products: 'Explore Products',
         cta_contact: 'Contact Us',
       },
