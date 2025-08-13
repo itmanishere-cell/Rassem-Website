@@ -28,7 +28,7 @@ export function SocialSection() {
 
 
     return (
-        <section className="relative bg-card rounded-lg shadow-lg overflow-hidden min-h-[30rem] flex items-center">
+        <section className="relative bg-card rounded-lg shadow-lg overflow-hidden min-h-[24rem] flex items-center">
              <div className={cn("absolute top-0 bottom-0 w-full md:w-1/2 h-full", directionStyles)}>
                 <div className="relative w-full h-full">
                     <Image
