@@ -41,8 +41,7 @@ export function Header() {
           <nav className="hidden md:flex items-center space-x-1 rtl:space-x-reverse">
             {navLinks.map((link) => (
               <Button key={link.href} variant="ghost" asChild className={cn(
-                pathname === link.href ? 'text-accent font-semibold' : 'text-foreground',
-                'hover:text-white'
+                pathname === link.href ? 'text-accent font-semibold' : 'text-foreground'
               )}>
                 <Link href={link.href}>{getLabel(link.labelKey)}</Link>
               </Button>

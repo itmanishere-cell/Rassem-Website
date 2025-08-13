@@ -167,7 +167,7 @@ export const siteContent = {
       },
       common: {
         image: {
-          src: 'https://placehold.co/800x600.png',
+          src: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755085506/freepik__a-bright-explosion-of-light-at-the-center-radiatin__7985_atdcik.png',
           hint: 'social media connection',
           alt: 'Connect with us on social media',
         },
