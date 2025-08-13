@@ -1,7 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
-import { useEffect } from 'react';
+import { useActionState, useEffect } from 'react';
+import { useFormStatus } from 'react-dom';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import * as z from 'zod';
@@ -58,7 +58,7 @@ const translations = {
 export function ContactForm() {
     const { t, language } = useLanguage();
     const { toast } = useToast();
-    const [state, formAction] = useFormState(submitInquiry, null);
+    const [state, formAction] = useActionState(submitInquiry, null);
 
     const formSchema = z.object({
         name: z.string().min(1, t({ en: translations.en.validation.name_required, fa: translations.fa.validation.name_required })),
