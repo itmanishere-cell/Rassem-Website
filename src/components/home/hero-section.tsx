@@ -7,6 +7,7 @@ import { useLanguage } from '@/context/language-context';
 import { Button } from '@/components/ui/button';
 import { ArrowRight } from 'lucide-react';
 import { siteContent } from '@/content/site-content';
+import { cn } from '@/lib/utils';
 
 const translations = siteContent.home.hero;
 
@@ -18,7 +19,10 @@ export function HeroSection() {
     <section className="relative overflow-hidden rounded-lg bg-card p-8 md:p-12">
         <div className="grid md:grid-cols-2 gap-8 items-center">
             <div className="z-10">
-                <h1 className="text-3xl md:text-4xl font-bold text-primary leading-relaxed">
+                <h1 className={cn(
+                    "font-bold text-primary leading-relaxed",
+                    language === 'fa' ? 'text-2xl md:text-3xl' : 'text-3xl md:text-4xl'
+                )}>
                     {content.headline}
                 </h1>
                 <p className="mt-4 text-lg text-muted-foreground">
@@ -26,7 +30,7 @@ export function HeroSection() {
                 </p>
                 <div className="mt-8 flex flex-col sm:flex-row gap-4">
                     <Button size="lg" asChild>
-                        <Link href="#products">
+                        <Link href="/products">
                             {content.cta_products}
                         </Link>
                     </Button>
