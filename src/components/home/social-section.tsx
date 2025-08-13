@@ -32,9 +32,9 @@ export function SocialSection() {
              <div className={cn("absolute top-0 bottom-0 w-full md:w-1/2 h-full", directionStyles)}>
                 <div className="relative w-full h-full">
                     <Image
-                        src="https://placehold.co/600x400.png"
-                        data-ai-hint="social media connection"
-                        alt="Connect with us on social media"
+                        src={translations.common.image.src}
+                        data-ai-hint={translations.common.image.hint}
+                        alt={translations.common.image.alt}
                         fill
                         className="object-cover"
                     />

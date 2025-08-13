@@ -4,11 +4,11 @@ import { Award, Wrench, Microscope, ShieldCheck, HeartPulse, BookUser, FileText,
 export const siteContent = {
   common: {
     logoUrl: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755084587/LOGO_jgpqdj.png',
-    footerLogoUrl: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755084587/LOGO_jgpqdj.png',
+    footerLogoUrl: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755084592/cropped-cropped-favicon-w-e1638097464747_rpr8um.png',
   },
   header: {
     en: {
-      brand: 'RaSSem',
+      brand: 'Rasem',
       navLinks: {
         home: 'Home',
         products: 'Products',
@@ -165,6 +165,13 @@ export const siteContent = {
           whatsapp: 'https://whatsapp.com',
         },
       },
+      common: {
+        image: {
+          src: 'https://placehold.co/800x600.png',
+          hint: 'social media connection',
+          alt: 'Connect with us on social media',
+        },
+      }
     },
   },
   about: {
