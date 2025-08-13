@@ -12,6 +12,7 @@ import { cn } from '@/lib/utils';
 import { siteContent } from '@/content/site-content';
 import Image from 'next/image';
 import { useHydration } from '@/hooks/use-hydration';
+import { NavigationLoader } from './navigation-loader';
 
 const navLinks = [
   { href: '/', labelKey: 'home' },
@@ -51,6 +52,7 @@ export function Header() {
           </nav>}
 
           <div className="flex items-center gap-2">
+            <NavigationLoader />
             {isHydrated && <Button variant="outline" size="icon" onClick={toggleLanguage} aria-label="Toggle Language">
                 <Languages className="h-5 w-5"/>
             </Button>}
