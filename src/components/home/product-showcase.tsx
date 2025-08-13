@@ -72,8 +72,8 @@ export function ProductShowcase() {
             </CarouselItem>
           ))}
         </CarouselContent>
-        <CarouselPrevious className="start-8" />
-        <CarouselNext className="end-8" />
+        <CarouselPrevious />
+        <CarouselNext />
       </Carousel>
     </section>
   );
