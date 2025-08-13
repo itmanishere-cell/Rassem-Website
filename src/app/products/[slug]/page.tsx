@@ -10,14 +10,14 @@ import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 
 export default function ProductDetailPage({ params }: { params: { slug: string } }) {
-  const { language, t } = useLanguage();
+  const { language } = useLanguage();
   const product = siteContent.products[language].products.find(p => p.id === params.slug);
 
   if (!product) {
     notFound();
   }
 
-  const backButtonText = t({ en: 'Back to Products', fa: 'بازگشت به محصولات' });
+  const backButtonText = language === 'fa' ? 'بازگشت به محصولات' : 'Back to Products';
 
   return (
     <div className="space-y-12">
