@@ -27,7 +27,7 @@ export function HeroSection() {
                 </p>
                 <div className="mt-8 flex flex-col sm:flex-row gap-4">
                     <Button size="lg" asChild>
-                        <Link href="/products">
+                        <Link href="/our-products">
                             {content.cta_products}
                         </Link>
                     </Button>

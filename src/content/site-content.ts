@@ -11,7 +11,7 @@ export const siteContent = {
       brand: 'Rasem',
       navLinks: {
         home: 'Home',
-        products: 'Products',
+        products: 'Our products',
         about: 'About Us',
         service: 'After-Sales Service',
         contact: 'Contact Us',
@@ -21,7 +21,7 @@ export const siteContent = {
       brand: 'راسم',
       navLinks: {
         home: 'خانه',
-        products: 'محصولات',
+        products: 'محصولات ما',
         about: 'درباره ما',
         service: 'خدمات پس از فروش',
         contact: 'تماس با ما',

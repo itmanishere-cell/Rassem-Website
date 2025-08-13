@@ -1,5 +1,4 @@
 
-
 'use client';
 
 import Image from 'next/image';
@@ -53,7 +52,7 @@ export default function ProductDetailPage() {
     <div className="space-y-12">
       <div className="flex justify-start">
         <Button asChild variant="outline">
-          <Link href="/products">
+          <Link href="/our-products">
             <ArrowLeft className="me-2" />
             {backButtonText}
           </Link>

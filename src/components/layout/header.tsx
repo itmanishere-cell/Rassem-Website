@@ -15,7 +15,7 @@ import { useHydration } from '@/hooks/use-hydration';
 
 const navLinks = [
   { href: '/', labelKey: 'home' },
-  { href: '/products', labelKey: 'products' },
+  { href: '/our-products', labelKey: 'products' },
   { href: '/about', labelKey: 'about' },
   { href: '/service', labelKey: 'service' },
   { href: '/contact', labelKey: 'contact' },
@@ -43,7 +43,7 @@ export function Header() {
           {isHydrated && <nav className="hidden md:flex items-center space-x-1 rtl:space-x-reverse">
             {navLinks.map((link) => (
               <Button key={link.href} variant="ghost" asChild className={cn(
-                pathname === link.href ? 'text-accent font-semibold' : 'text-foreground'
+                pathname.startsWith(link.href) && link.href !== '/' || pathname === link.href ? 'text-accent font-semibold' : 'text-foreground'
               )}>
                 <Link href={link.href}>{getLabel(link.labelKey)}</Link>
               </Button>
@@ -70,7 +70,7 @@ export function Header() {
                                 href={link.href}
                                 className={cn(
                                 'text-lg',
-                                pathname === link.href ? 'text-accent font-semibold' : 'text-foreground',
+                                pathname.startsWith(link.href) && link.href !== '/' || pathname === link.href ? 'text-accent font-semibold' : 'text-foreground',
                                 'hover:text-accent transition-colors'
                                 )}
                                 onClick={() => setMobileMenuOpen(false)}

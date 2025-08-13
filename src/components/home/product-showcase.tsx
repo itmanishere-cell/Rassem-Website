@@ -46,7 +46,7 @@ function ProductCard({ product }: { product: any }) {
                     <p className="text-muted-foreground text-sm mt-2 line-clamp-3 h-[60px]">{product.description}</p>
                 </div>
                 <Button asChild className="mt-4 group/button">
-                    <Link href={`/products/${product.id}`}>
+                    <Link href={`/our-products/${product.id}`}>
                         {buttonText}
                         <ArrowIcon className="ms-2 h-4 w-4 transition-transform duration-300 rtl:group-hover/button:-translate-x-1 ltr:group-hover/button:translate-x-1" />
                     </Link>
@@ -97,5 +97,3 @@ export function ProductShowcase() {
     </section>
   );
 }
-
-

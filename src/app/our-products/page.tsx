@@ -8,7 +8,7 @@ import { siteContent } from '@/content/site-content';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, ArrowLeft } from 'lucide-react';
 
-export default function ProductsPage() {
+export default function OurProductsPage() {
   const { language } = useLanguage();
   const content = siteContent.products[language];
   const ArrowIcon = language === 'fa' ? ArrowLeft : ArrowRight;
@@ -20,10 +20,10 @@ export default function ProductsPage() {
         <h1 className="text-4xl font-bold tracking-tight text-primary">{content.title}</h1>
         <p className="mt-4 text-lg text-muted-foreground max-w-3xl mx-auto">{content.description}</p>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
         {content.products.map((product) => (
-          <div key={product.id} className="group relative flex flex-col">
-            <div className="relative w-full aspect-[4/3] rounded-lg overflow-hidden bg-muted">
+          <div key={product.id} className="group relative flex flex-col bg-card border rounded-lg overflow-hidden shadow-sm transition-shadow hover:shadow-lg">
+            <div className="relative w-full aspect-[4/3] bg-muted overflow-hidden">
               <Image
                 src={product.image}
                 alt={product.name}
@@ -32,14 +32,14 @@ export default function ProductsPage() {
                 className="object-cover transition-transform duration-300 group-hover:scale-105"
               />
             </div>
-            <div className="mt-6 flex-grow flex flex-col">
+            <div className="p-6 flex-grow flex flex-col">
                 <h3 className="text-xl font-semibold text-primary">
-                    <Link href={`/products/${product.id}`}>
+                    <Link href={`/our-products/${product.id}`}>
                     <span className="absolute inset-0 z-10" aria-hidden="true" />
                     {product.name}
                     </Link>
                 </h3>
-                <p className="mt-2 text-sm text-muted-foreground flex-grow">{product.description}</p>
+                <p className="mt-2 text-sm text-muted-foreground flex-grow line-clamp-3">{product.description}</p>
                  <div className="mt-4">
                     <Button variant="ghost" className="p-0 h-auto text-sm font-semibold text-accent hover:text-accent group/button">
                         {viewDetailsText}
