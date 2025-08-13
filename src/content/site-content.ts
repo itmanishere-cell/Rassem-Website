@@ -308,7 +308,9 @@ export const siteContent = {
         {
           id: '2',
           name: 'Product Model SG-200',
-          description: 'This is a detailed description for Product Model SG-200. It is designed for maximum efficiency and reliability, meeting all the required safety standards.',
+          description: `This is a detailed description for Product Model SG-200.
+It is designed for maximum efficiency and reliability.
+It also meets all the required safety standards.`,
           image: 'https://placehold.co/800x600.png',
           hint: 'autoclave product',
         },
@@ -412,7 +414,9 @@ export const siteContent = {
         {
           id: '2',
           name: 'محصول مدل SG-200',
-          description: 'این توضیحات دقیقی برای محصول مدل SG-200 است. این دستگاه برای حداکثر کارایی و قابلیت اطمینان طراحی شده و تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.',
+          description: `این توضیحات دقیقی برای محصول مدل SG-200 است.
+این دستگاه برای حداکثر کارایی و قابلیت اطمینان طراحی شده است.
+همچنین تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.`,
           image: 'https://placehold.co/800x600.png',
           hint: 'autoclave product',
         },

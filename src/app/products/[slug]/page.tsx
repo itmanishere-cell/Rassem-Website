@@ -7,7 +7,7 @@ import { siteContent } from '@/content/site-content';
 import { notFound } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { ArrowLeft, CheckCircle, Thermometer, Zap, Lock, Package, Droplets, User, Power, Wind, Cpu, SdCard, TestTube2, AlertTriangle, Layers } from 'lucide-react';
+import { ArrowLeft, CheckCircle, Thermometer, Zap, Lock, Package, Droplets, User, Power, Wind, Cpu, HardDrive, TestTube2, AlertTriangle, Layers } from 'lucide-react';
 
 export default function ProductDetailPage({ params }: { params: { slug: string } }) {
   const { language } = useLanguage();
@@ -28,7 +28,7 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
     "Complete drying system": Wind,
     "Manual and automatic water supply": Droplets,
     "Available in 22L and 24L models": Package,
-    "SD Card slot": SdCard,
+    "SD Card slot": HardDrive,
     "Auto Test system": TestTube2,
     "Operable without an operator present": User,
     "Chamber heats up immediately": Power,
