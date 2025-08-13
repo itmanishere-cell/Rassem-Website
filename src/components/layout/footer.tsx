@@ -19,7 +19,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
           <div className="flex flex-col items-center md:items-start">
             <Link href="/" className="flex items-center gap-2 mb-4 hover:opacity-80 transition-opacity">
-              <Image src={siteContent.common.logoUrl} alt="brand logo" width={170} height={50} className="h-[50px] w-auto" />
+              <Image src={siteContent.common.footerLogoUrl} alt="brand logo" width={170} height={50} className="h-[50px] w-auto" />
             </Link>
             <p className="text-sm text-primary-foreground/70">
               {content.slogan}

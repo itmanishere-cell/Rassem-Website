@@ -4,6 +4,7 @@ import { Award, Wrench, Microscope, ShieldCheck, HeartPulse, BookUser, FileText,
 export const siteContent = {
   common: {
     logoUrl: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755084587/LOGO_jgpqdj.png',
+    footerLogoUrl: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755084587/LOGO_jgpqdj.png',
   },
   header: {
     en: {
