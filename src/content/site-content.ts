@@ -127,6 +127,18 @@ export const siteContent = {
           { icon: ShieldCheck, title: 'قابلیت اطمینان اثبات شده', description: 'مورد اعتماد بیمارستان‌ها، آزمایشگاه‌ها و صنایع در سراسر جهان برای کاربردهای حیاتی استریلیزاسیون.' },
         ],
       },
+    },
+    homeCta: {
+      en: {
+        title: 'Ready to Elevate Your Standards?',
+        description: 'Our team is here to help you find the perfect sterilization solution for your needs. Contact us today for a consultation or a quote.',
+        buttonText: 'Contact Us Now'
+      },
+      fa: {
+        title: 'آماده ارتقای استانداردهای خود هستید؟',
+        description: 'تیم ما آماده است تا به شما در یافتن بهترین راه‌حل استریلیزاسیون برای نیازهایتان کمک کند. برای مشاوره یا دریافت پیش‌فاکتور همین امروز با ما تماس بگیرید.',
+        buttonText: 'اکنون تماس بگیرید'
+      }
     }
   },
   about: {
