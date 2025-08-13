@@ -7,9 +7,10 @@ import { usePathname } from 'next/navigation';
 import { useLanguage } from '@/context/language-context';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger, SheetClose } from '@/components/ui/sheet';
-import { Menu, ShieldCheck, Languages } from 'lucide-react';
+import { Menu, Languages } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { siteContent } from '@/content/site-content';
+import Image from 'next/image';
 
 const navLinks = [
   { href: '/', labelKey: 'home' },
@@ -34,7 +35,7 @@ export function Header() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2 text-primary hover:text-accent transition-colors">
-            <ShieldCheck className="w-8 h-8" />
+            <Image src={siteContent.common.logoUrl} alt="brand logo" width={32} height={32} />
             <span className="text-xl font-bold">{content.brand}</span>
           </Link>
           

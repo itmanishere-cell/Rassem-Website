@@ -1,9 +1,10 @@
 'use client';
 
 import Link from 'next/link';
-import { ShieldCheck, Phone, Mail, MapPin } from 'lucide-react';
+import { Phone, Mail, MapPin } from 'lucide-react';
 import { useLanguage } from '@/context/language-context';
 import { siteContent } from '@/content/site-content';
+import Image from 'next/image';
 
 export function Footer() {
   const year = new Date().getFullYear();
@@ -17,7 +18,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
           <div className="flex flex-col items-center md:items-start">
             <Link href="/" className="flex items-center gap-2 mb-4 hover:opacity-80 transition-opacity">
-              <ShieldCheck className="w-8 h-8" />
+              <Image src={siteContent.common.logoUrl} alt="brand logo" width={32} height={32} />
               <span className="text-xl font-bold">{content.brand}</span>
             </Link>
             <p className="text-sm text-primary-foreground/70">

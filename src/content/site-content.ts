@@ -2,6 +2,9 @@
 import { Award, Wrench, Microscope, ShieldCheck, HeartPulse, BookUser, FileText, Users, Phone, Package, MessageSquare } from 'lucide-react';
 
 export const siteContent = {
+  common: {
+    logoUrl: 'https://placehold.co/64x64.png',
+  },
   header: {
     en: {
       brand: 'RaSSem',
