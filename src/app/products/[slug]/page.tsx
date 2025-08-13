@@ -23,7 +23,7 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
   const icons: { [key: string]: React.ElementType } = {
     "High-power vacuum pump": Zap,
     "Dual Head technology": Layers,
-    "Three-stage incremental vacuum": Thermometer,
+    "Three-stage incremental vacuum creation": Thermometer,
     "Elegant and ergonomic design": Package,
     "Door lock for enhanced safety": Lock,
     "Complete drying system": Wind,
@@ -58,8 +58,8 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-        <div className="md:col-span-1">
-            <div className="relative aspect-square rounded-lg overflow-hidden shadow-lg">
+        <div className="md:col-span-1 space-y-4">
+            <div className="relative aspect-square rounded-lg overflow-hidden shadow-lg max-w-md mx-auto">
               <Image
                 src={product.image}
                 alt={product.name}
@@ -68,6 +68,7 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
                 className="object-cover"
               />
             </div>
+            <p className="text-muted-foreground text-center max-w-md mx-auto">{product.description}</p>
         </div>
         <div className="md:col-span-1 space-y-8">
           <h1 className="text-4xl font-bold text-primary">{product.name}</h1>
