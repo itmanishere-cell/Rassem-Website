@@ -55,7 +55,7 @@ export function ProductShowcase() {
                           className="object-cover transition-transform duration-300 group-hover:scale-105"
                       />
                   </div>
-                  <CardContent className="flex flex-col items-center justify-between p-6 text-center w-full">
+                  <CardContent className="flex flex-col flex-grow items-center justify-between p-6 text-center w-full">
                     <div className='w-full'>
                         <h3 className="font-semibold text-lg text-primary">{product.name}</h3>
                         <p className="text-muted-foreground text-sm mt-2 line-clamp-3 h-[60px]">{product.description}</p>
@@ -63,7 +63,7 @@ export function ProductShowcase() {
                     <Button asChild className="mt-4 group/button">
                       <Link href={`/products/${product.id}`}>
                         {buttonText}
-                        <ArrowIcon className="ms-2 h-4 w-4 transition-transform duration-300 rtl:group-hover/button:-translate-x-1 group-hover/button:translate-x-1" />
+                        <ArrowIcon className="ms-2 h-4 w-4 transition-transform duration-300 rtl:group-hover/button:-translate-x-1 ltr:group-hover/button:translate-x-1" />
                       </Link>
                     </Button>
                   </CardContent>
