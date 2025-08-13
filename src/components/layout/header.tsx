@@ -35,8 +35,7 @@ export function Header() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           <Link href="/" className="flex items-center gap-2 text-primary hover:text-accent transition-colors">
-            <Image src={siteContent.common.logoUrl} alt="brand logo" width={32} height={32} />
-            <span className="text-xl font-bold">{content.brand}</span>
+            <Image src={siteContent.common.logoUrl} alt="brand logo" width={170} height={50} priority className="h-[50px] w-auto"/>
           </Link>
           
           <nav className="hidden md:flex items-center space-x-1 rtl:space-x-reverse">
