@@ -3,13 +3,13 @@ import { Award, Wrench, Microscope, ShieldCheck, HeartPulse, BookUser, FileText,
 
 export const siteContent = {
   common: {
-    logoUrl: 'https://placehold.co/64x64.png',
+    logoUrl: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755084587/LOGO_jgpqdj.png',
   },
   header: {
     en: {
       brand: 'RaSSem',
       navLinks: {
-        home: 'Rassem',
+        home: 'Home',
         products: 'Products',
         about: 'About Us',
         service: 'After-Sales Service',
@@ -17,7 +17,7 @@ export const siteContent = {
       },
     },
     fa: {
-      brand: 'استریل‌گارد',
+      brand: 'راسم',
       navLinks: {
         home: 'خانه',
         products: 'محصولات',
