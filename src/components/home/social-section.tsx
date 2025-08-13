@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { useLanguage } from '@/context/language-context';
 import { siteContent } from '@/content/site-content';
 import { Instagram, Linkedin, Send, MessageSquare } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 const translations = siteContent.home.socialSection;
 
@@ -22,10 +23,26 @@ export function SocialSection() {
     const { language } = useLanguage();
     const content = translations[language];
 
+    const directionStyles = language === 'fa' ? 'md:left-0 md:rounded-l-lg' : 'md:right-0 md:rounded-r-lg';
+    const contentPadding = language === 'fa' ? 'md:pl-[55%]' : 'md:pr-[55%]';
+
+
     return (
-        <section className="bg-card p-8 md:p-12 rounded-lg shadow-lg overflow-hidden">
-            <div className="grid md:grid-cols-2 gap-12 items-center">
-                <div className="space-y-6">
+        <section className="relative bg-card rounded-lg shadow-lg overflow-hidden min-h-[30rem] flex items-center">
+             <div className={cn("absolute top-0 bottom-0 w-full md:w-1/2 h-full", directionStyles)}>
+                <div className="relative w-full h-full">
+                    <Image
+                        src="https://placehold.co/600x400.png"
+                        data-ai-hint="social media connection"
+                        alt="Connect with us on social media"
+                        fill
+                        className="object-cover"
+                    />
+                     <div className="absolute inset-0 bg-primary/20 md:hidden" />
+                </div>
+            </div>
+            <div className={cn("relative z-10 p-8 md:p-12 w-full", contentPadding)}>
+                 <div className="space-y-6 max-w-md">
                     <h2 className="text-3xl font-bold text-primary">{content.title}</h2>
                     <p className="text-lg text-muted-foreground">{content.description}</p>
                     <div className="flex flex-wrap gap-4">
@@ -37,15 +54,6 @@ export function SocialSection() {
                             </Button>
                         ))}
                     </div>
-                </div>
-                <div className="relative w-full h-80 rounded-lg overflow-hidden">
-                    <Image
-                        src="https://placehold.co/600x400.png"
-                        data-ai-hint="social media connection"
-                        alt="Connect with us on social media"
-                        fill
-                        className="object-cover"
-                    />
                 </div>
             </div>
         </section>
