@@ -6,6 +6,8 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster";
 import { cn } from '@/lib/utils';
 import { Vazirmatn } from 'next/font/google';
+import { Suspense } from 'react';
+import { NavigationProgress } from '@/components/layout/navigation-progress';
 
 export const metadata: Metadata = {
   title: 'SterilGuard Solutions | Advanced Sterilization Autoclaves',
@@ -28,6 +30,9 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <body className={cn("font-body antialiased bg-background text-foreground", vazirmatn.variable)}>
         <LanguageProvider>
+          <Suspense>
+            <NavigationProgress />
+          </Suspense>
           <div className="flex flex-col min-h-screen">
             <Header />
             <main className="flex-grow container mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
