@@ -19,26 +19,24 @@ export default function ProductsPage() {
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
         {content.products.map((product) => (
-          <Link key={product.id} href={`/products/${product.id}`} legacyBehavior>
-            <a className="block group">
-              <Card className="overflow-hidden h-full transition-shadow duration-300 hover:shadow-xl">
-                <div className="relative w-full h-60">
-                  <Image
-                    src={product.image}
-                    alt={product.name}
-                    data-ai-hint={product.hint}
-                    fill
-                    className="object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
-                </div>
-                <CardHeader>
-                  <CardTitle className="text-lg text-primary">{product.name}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm text-muted-foreground line-clamp-3">{product.description}</p>
-                </CardContent>
-              </Card>
-            </a>
+          <Link key={product.id} href={`/products/${product.id}`} className="block group">
+            <Card className="overflow-hidden h-full transition-shadow duration-300 hover:shadow-xl">
+              <div className="relative w-full h-60">
+                <Image
+                  src={product.image}
+                  alt={product.name}
+                  data-ai-hint={product.hint}
+                  fill
+                  className="object-cover transition-transform duration-300 group-hover:scale-105"
+                />
+              </div>
+              <CardHeader>
+                <CardTitle className="text-lg text-primary">{product.name}</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <p className="text-sm text-muted-foreground line-clamp-3">{product.description}</p>
+              </CardContent>
+            </Card>
           </Link>
         ))}
       </div>
