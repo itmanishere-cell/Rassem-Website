@@ -30,17 +30,19 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
         </Button>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
-        <div className="relative aspect-square rounded-lg overflow-hidden shadow-lg">
-          <Image
-            src={product.image}
-            alt={product.name}
-            data-ai-hint={product.hint}
-            fill
-            className="object-cover"
-          />
+      <div className="grid grid-cols-1 md:grid-cols-5 gap-12 items-start">
+        <div className="md:col-span-2">
+            <div className="relative aspect-square rounded-lg overflow-hidden shadow-lg">
+              <Image
+                src={product.image}
+                alt={product.name}
+                data-ai-hint={product.hint}
+                fill
+                className="object-cover"
+              />
+            </div>
         </div>
-        <div className="space-y-6">
+        <div className="md:col-span-3 space-y-6">
           <h1 className="text-4xl font-bold text-primary">{product.name}</h1>
           <p className="text-lg leading-relaxed text-muted-foreground">{product.description}</p>
           {/* You can add more product details here */}
