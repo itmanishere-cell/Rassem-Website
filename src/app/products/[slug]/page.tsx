@@ -8,10 +8,12 @@ import { notFound } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
+import { use } from 'react';
 
 export default function ProductDetailPage({ params }: { params: { slug: string } }) {
+  const resolvedParams = use(Promise.resolve(params));
   const { language } = useLanguage();
-  const product = siteContent.products[language].products.find(p => p.id === params.slug);
+  const product = siteContent.products[language].products.find(p => p.id === resolvedParams.slug);
 
   if (!product) {
     notFound();
@@ -30,8 +32,8 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
         </Button>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-5 gap-12 items-start">
-        <div className="md:col-span-2">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-12 items-start">
+        <div className="md:col-span-1">
             <div className="relative aspect-square rounded-lg overflow-hidden shadow-lg">
               <Image
                 src={product.image}
@@ -42,7 +44,7 @@ export default function ProductDetailPage({ params }: { params: { slug: string }
               />
             </div>
         </div>
-        <div className="md:col-span-3 space-y-6">
+        <div className="md:col-span-2 space-y-6">
           <h1 className="text-4xl font-bold text-primary">{product.name}</h1>
           <p className="text-lg leading-relaxed text-muted-foreground">{product.description}</p>
           {/* You can add more product details here */}

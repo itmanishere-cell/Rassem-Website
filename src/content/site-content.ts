@@ -1,4 +1,5 @@
-import { Award, Wrench, Microscope, ShieldCheck, HeartPulse } from 'lucide-react';
+
+import { Award, Wrench, Microscope, ShieldCheck, HeartPulse, BookUser, FileText, Users, Phone, Package, MessageSquare } from 'lucide-react';
 
 export const siteContent = {
   header: {
@@ -8,7 +9,7 @@ export const siteContent = {
         home: 'Rassem',
         products: 'Products',
         about: 'About Us',
-        service: 'Service',
+        service: 'After-Sales Service',
         contact: 'Contact Us',
       },
     },
@@ -18,7 +19,7 @@ export const siteContent = {
         home: 'خانه',
         products: 'محصولات',
         about: 'درباره ما',
-        service: 'خدمات',
+        service: 'خدمات پس از فروش',
         contact: 'تماس با ما',
       },
     },
@@ -160,26 +161,88 @@ export const siteContent = {
         ],
     }
   },
-  service: {
+  afterSales: {
     en: {
-        title: 'After-Sales Service',
-        description: 'Our commitment to you continues long after your purchase. We offer comprehensive after-sales services to ensure your equipment operates at peak performance.',
-        formTitle: 'Request Service Online',
-        services: [
-            { title: 'Technical Support', description: 'Our expert technicians are available to help you with any operational questions or troubleshooting needs. We provide remote assistance to resolve issues quickly.', icon: Wrench },
-            { title: 'Warranty & Repairs', description: 'All our products come with a comprehensive warranty. In the unlikely event of a malfunction, our certified engineers will provide prompt and effective repair services.', icon: ShieldCheck },
-            { title: 'Maintenance Plans', description: 'Ensure the longevity and reliability of your autoclave with our preventive maintenance plans. Regular servicing helps prevent downtime and costly repairs.', icon: HeartPulse },
-        ],
+      title: 'After-Sales Services',
+      intro: 'The After-Sales and Technical Service Department aims to meet the needs of the medical community and healthcare centers by providing comprehensive services for all our devices, delivered by experienced and specialized personnel.',
+      services: [
+        {
+          icon: BookUser,
+          title: 'User Training After Installation',
+          description: 'To prevent device misuse, we provide short training videos, a Persian user manual, quick installation guides, and essential operational tips. This ensures maximum efficiency and extends the lifespan of the equipment.',
+        },
+        {
+          icon: FileText,
+          title: 'Service and Maintenance Contracts',
+          description: 'Through regular, pre-scheduled inspections, we significantly reduce the risk of device failure or downtime. Preventive maintenance avoids potential malfunctions and reduces long-term costs.',
+        },
+        {
+          icon: Users,
+          title: 'Ongoing Training for Experts',
+          description: 'Our specialized technicians participate in periodic training sessions to stay updated with the latest advancements. We recommend using our certified experts for all repairs to avoid risks.',
+        },
+        {
+          icon: Phone,
+          title: 'Real-Time Service Support',
+          description: 'Our After-Sales Service Department offers phone troubleshooting, dispatch of skilled and well-equipped technicians, and remote service support when necessary.',
+        },
+        {
+          icon: Package,
+          title: 'Spare Parts Forecasting and Supply',
+          description: 'Maintaining a stock of spare parts in a secure, mechanized warehouse enables us to deliver services faster and with higher quality, minimizing your downtime.',
+        },
+        {
+          icon: MessageSquare,
+          title: 'Customer Complaints and Relationship Management',
+          description: 'Our Complaints Department focuses on maximizing customer satisfaction by maintaining two-way communication and implementing corrective measures to improve product and service quality.',
+        },
+      ],
+      cta: {
+        title: 'Your Peace of Mind is Our Priority',
+        description: 'We are committed to providing high-quality after-sales service to earn your trust. Contact us for any support you need.',
+        button: 'Contact Us Now',
+      },
     },
     fa: {
-        title: 'خدمات پس از فروش',
-        description: 'تعهد ما به شما پس از خرید نیز ادامه دارد. ما خدمات پس از فروش جامعی را برای اطمینان از عملکرد بهینه تجهیزات شما ارائه می‌دهیم.',
-        formTitle: 'درخواست آنلاین خدمات',
-        services: [
-            { title: 'پشتیبانی فنی', description: 'تکنسین‌های متخصص ما برای کمک به شما در مورد هرگونه سوال عملیاتی یا نیاز به عیب‌یابی در دسترس هستند. ما برای حل سریع مشکلات، کمک از راه دور ارائه می‌دهیم.', icon: Wrench },
-            { title: 'گارانتی و تعمیرات', description: 'تمام محصولات ما با گارانتی جامع عرضه می‌شوند. در صورت بروز نقص فنی، مهندسان مجاز ما خدمات تعمیر سریع و مؤثری را ارائه خواهند داد.', icon: ShieldCheck },
-            { title: 'برنامه‌های نگهداری', description: 'با برنامه‌های نگهداری پیشگیرانه ما، طول عمر و قابلیت اطمینان اتوکلاو خود را تضمین کنید. سرویس منظم به جلوگیری از توقف کار و تعمیرات پرهزینه کمک می‌کند.', icon: HeartPulse },
-        ],
+      title: 'خدمات پس از فروش',
+      intro: 'واحد خدمات پس از فروش و خدمات فنی با هدف تامین نیازهای جامعه محترم پزشکی و مراکز درمانی و بهداشتی و در جهت تکمیل فرایند فروش، خدمات همه جانبه خود را برای کلیه دستگاه‌ها و تجهیزات ارائه می‌نماید.',
+      services: [
+        {
+          icon: BookUser,
+          title: 'آموزش کاربر پس از نصب',
+          description: 'جهت جلوگیری از عدم استفاده از دستگاه‌ها به دلیل عدم آموزش کافی کاربران، ویدئوهای آموزشی کوتاه، دفترچه راهنمای فارسی، راهنمای نصب سریع و نکات ضروری عملکرد صحیح دستگاه ارائه می‌گردد.',
+        },
+        {
+          icon: FileText,
+          title: 'قراردادهای سرویس و نگهداری',
+          description: 'بازدیدهای دوره‌ای و برنامه‌ریزی شده، ریسک از کار افتادن دستگاه را به شکل چشمگیری کاهش می‌دهد. مزیت اصلی نگهداری پیشگیرانه، جلوگیری از بروز ایرادات احتمالی در تجهیزات است.',
+        },
+        {
+          icon: Users,
+          title: 'آموزش مداوم کارشناسان فروش و خدمات',
+          description: 'تکنسین‌های متخصص ما در دوره‌های آموزشی دوره‌ای که توسط نمایندگان رسمی سازنده برگزار می‌شود، شرکت می‌کنند تا همیشه با آخرین پیشرفت‌ها به‌روز باشند.',
+        },
+        {
+          icon: Phone,
+          title: 'پشتیبانی خدمات در لحظه',
+          description: 'واحد خدمات پس از فروش ما، عیب‌یابی تلفنی، اعزام تکنسین‌های ماهر و مجهز و در صورت لزوم، پشتیبانی از راه دور را ارائه می‌دهد.',
+        },
+        {
+          icon: Package,
+          title: 'پیش‌بینی و تامین قطعات یدکی',
+          description: 'نگهداری قطعات یدکی در انباری مکانیزه و ایمن، ما را قادر می‌سازد تا خدمات را سریع‌تر و با کیفیت بالاتر ارائه دهیم و زمان توقف دستگاه شما را به حداقل برسانیم.',
+        },
+        {
+          icon: MessageSquare,
+          title: 'مدیریت شکایات و ارتباط با مشتریان',
+          description: 'واحد رسیدگی به شکایات به منظور به حداکثر رساندن رضایت مشتریان از طریق ارتباط دو سویه و اجرای اقدامات پیشگیرانه و اصلاحی جهت بهبود کیفیت محصولات و خدمات تاسیس گردیده است.',
+        },
+      ],
+      cta: {
+        title: 'آرامش خاطر شما اولویت ماست',
+        description: 'ما متعهد به ارائه خدمات پس از فروش با کیفیت بالا برای جلب اعتماد شما هستیم. برای هرگونه پشتیبانی با ما تماس بگیرید.',
+        button: 'اکنون با ما تماس بگیرید',
+      },
     },
   },
   contact: {
