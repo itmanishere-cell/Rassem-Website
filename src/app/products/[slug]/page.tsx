@@ -8,12 +8,10 @@ import { notFound } from 'next/navigation';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
-import { use } from 'react';
 
 export default function ProductDetailPage({ params }: { params: { slug: string } }) {
-  const resolvedParams = use(Promise.resolve(params));
   const { language } = useLanguage();
-  const product = siteContent.products[language].products.find(p => p.id === resolvedParams.slug);
+  const product = siteContent.products[language].products.find(p => p.id === params.slug);
 
   if (!product) {
     notFound();
