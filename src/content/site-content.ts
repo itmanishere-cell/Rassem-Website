@@ -83,7 +83,7 @@ export const siteContent = {
         cta_contact: 'تماس با ما',
       },
       image: {
-        src: "https://placehold.co/600x400.png",
+        src: "http://rasemmedical.com/img/1.png",
         hint: "autoclave machine",
         alt: "Sterilization Autoclave",
       }
@@ -274,7 +274,7 @@ export const siteContent = {
           id: '1',
           name: 'Product Model SG-100',
           description: 'This is a detailed description for Product Model SG-100. It is designed for maximum efficiency and reliability, meeting all the required safety standards.',
-          image: 'https://placehold.co/800x600.png',
+          image: 'http://rasemmedical.com/img/1.png',
           hint: 'autoclave product',
         },
         {
@@ -350,7 +350,7 @@ export const siteContent = {
           id: '1',
           name: 'محصول مدل SG-100',
           description: 'این توضیحات دقیقی برای محصول مدل SG-100 است. این دستگاه برای حداکثر کارایی و قابلیت اطمینان طراحی شده و تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.',
-          image: 'https://placehold.co/800x600.png',
+          image: 'http://rasemmedical.com/img/1.png',
           hint: 'autoclave product',
         },
         {
@@ -420,3 +420,5 @@ export const siteContent = {
     },
   }
 };
+
+    
