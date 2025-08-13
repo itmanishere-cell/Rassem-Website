@@ -83,7 +83,7 @@ export const siteContent = {
         cta_contact: 'تماس با ما',
       },
       image: {
-        src: "http://rasemmedical.com/img/1.png",
+        src: "https://res.cloudinary.com/do5c49tin/image/upload/v1755077447/freepik__create-a-picture-for-this-title-with-our-autoclave__7984_oqjrte.png",
         hint: "autoclave machine",
         alt: "Sterilization Autoclave",
       }
@@ -420,5 +420,3 @@ export const siteContent = {
     },
   }
 };
-
-    
