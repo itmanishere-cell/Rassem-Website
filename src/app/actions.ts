@@ -1,4 +1,3 @@
-// NOTE: This file should be placed at `src/app/actions.ts`
 'use server';
 
 // This is a server action that can be called from client components.
@@ -8,8 +7,8 @@ export async function submitInquiry(
   prevState: any,
   formData: FormData
 ) {
-  // Simulate network delay to show pending UI
-  await new Promise(resolve => setTimeout(resolve, 1500));
+  // Simulate network delay to show pending UI - REMOVED for performance
+  // await new Promise(resolve => setTimeout(resolve, 1500));
 
   const name = formData.get('name');
   const email = formData.get('email');
