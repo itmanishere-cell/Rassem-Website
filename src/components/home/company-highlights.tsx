@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useLanguage } from '@/context/language-context';
@@ -24,7 +25,7 @@ export function CompanyHighlights() {
                 <div className="bg-accent/20 p-4 rounded-full">
                   <Icon className="h-8 w-8 text-accent" />
                 </div>
-                <CardTitle className="mt-4">{highlight.title}</CardTitle>
+                <CardTitle className="mt-4 text-xl">{highlight.title}</CardTitle>
               </CardHeader>
               <CardDescription className="p-6 pt-0">
                 {highlight.description}
