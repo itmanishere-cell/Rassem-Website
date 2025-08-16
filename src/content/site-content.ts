@@ -212,7 +212,7 @@ export const siteContent = {
       intro: 'The After-Sales and Technical Service Department aims to meet the needs of the medical community and healthcare centers by providing comprehensive services for all our devices, delivered by experienced and specialized personnel.',
       hero: {
         image: {
-          src: 'https://placehold.co/1600x600.png',
+          src: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755344640/Untitled-1_xpzk1c.png',
           alt: 'After-Sales Service',
           hint: 'customer service team',
         },
@@ -260,7 +260,7 @@ export const siteContent = {
       intro: 'واحد خدمات پس از فروش و خدمات فنی با هدف تامین نیازهای جامعه محترم پزشکی و مراکز درمانی و بهداشتی و در جهت تکمیل فرایند فروش، خدمات همه جانبه خود را برای کلیه دستگاه‌ها و تجهیزات ارائه می‌نماید.',
       hero: {
         image: {
-          src: 'https://placehold.co/1600x600.png',
+          src: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755344640/Untitled-1_xpzk1c.png',
           alt: 'خدمات پس از فروش',
           hint: 'customer service team',
         },
@@ -310,18 +310,28 @@ export const siteContent = {
       description: 'Get in touch with us for sales inquiries, support, or any other questions. We are here to help you.',
       formTitle: 'Send us a Message',
       contactInfo: 'Contact Information',
-      address: '123 Industrial Ave, Tech City, 14567, Iran',
-      phone: '+98 21 8888 8888',
-      email: 'info@sterilguardsolutions.com'
+      address: 'No152 Darya BLV ,Sa-adat Abad, Iran',
+      phone: '021-88099459',
+      email: 'info@rasemmedical.com',
+      image: {
+        src: 'https://placehold.co/1200x800.png',
+        alt: 'Map placeholder showing company location',
+        hint: 'map city',
+      },
     },
     fa: {
       title: 'تماس با ما',
       description: 'برای سوالات فروش، پشتیبانی یا هر سوال دیگری با ما در تماس باشید. ما اینجا هستیم تا به شما کمک کنیم.',
       formTitle: 'برای ما پیام ارسال کنید',
       contactInfo: 'اطلاعات تماس',
-      address: 'خیابان صنعتی ۱۲۳، شهرک فناوری، ۱۴۵۶۷، ایران',
-      phone: '۸۸۸۸ ۸۸۸۸ - ۰۲۱',
-      email: 'info@sterilguardsolutions.com'
+      address: 'تهران - سعادت آباد - بلوار دریا - پلاک 162 - طبقه دوم',
+      phone: '021-88099459',
+      email: 'info@rasemmedical.com',
+      image: {
+        src: 'https://placehold.co/1200x800.png',
+        alt: 'Map placeholder showing company location',
+        hint: 'map city',
+      },
     }
   },
   products: {
@@ -373,7 +383,7 @@ It also meets all the required safety standards.`,
 
           image: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755341905/OnixB_5_0_xshnrl.jpg',
           hint: 'autoclave product',
-             features: [
+          features: [
             { title: "Powerful Vacuum Pump", description: "(Pre Vacuum by fractional method – Post Vacuum)" },
             { title: "Dual Head Technology", description: "For extended vacuum pump lifespan" },
             { title: "Three-stage Vacuum Creation", description: "Up to -0.9 bar" },
@@ -393,8 +403,8 @@ It also meets all the required safety standards.`,
             { title: "Advanced Microprocessor System" },
             { title: "Automatic Waste Water Tank Drainage" },
             { title: "7 kg Capacity" }
-             ]
-          
+          ]
+
         },
         {
           id: '3',
@@ -423,7 +433,7 @@ It also meets all the required safety standards.`,
             { title: "Automatic Waste Water Tank Drainage" },
             { title: "5 kg Capacity" }
           ]
-          
+
         },
         /*
         {
@@ -546,7 +556,7 @@ It also meets all the required safety standards.`,
             { title: "تخلیه خودکار مخزن آب کثیف" },
             { title: "ظرفیت 7 کیلوگرم" }
           ]
-          
+
         },
         {
           id: '3',
@@ -575,7 +585,7 @@ It also meets all the required safety standards.`,
             { title: "تخلیه خودکار مخزن آب کثیف" },
             { title: "ظرفیت 5 کیلوگرم" }
           ]
-          
+
         },
         /*
         {
@@ -628,7 +638,7 @@ It also meets all the required safety standards.`,
           hint: 'autoclave product',
         },*/
       ],
-      
+
     },
   }
 };

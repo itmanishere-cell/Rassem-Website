@@ -1,12 +1,22 @@
+
+'use client';
+
 import Image from 'next/image';
+import { useLanguage } from '@/context/language-context';
+import { siteContent } from '@/content/site-content';
+
+const translations = siteContent.contact;
 
 export function Map() {
+  const { language } = useLanguage();
+  const content = translations[language];
+
   return (
     <div className="h-96 w-full rounded-lg overflow-hidden relative bg-muted">
       <Image
-        src="https://placehold.co/1200x800.png"
-        data-ai-hint="map city"
-        alt="Map placeholder showing company location"
+        src={content.image.src}
+        data-ai-hint={content.image.hint}
+        alt={content.image.alt}
         fill
         className="object-cover"
       />
