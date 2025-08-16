@@ -314,7 +314,7 @@ export const siteContent = {
       phone: '021-88099459',
       email: 'info@rasemmedical.com',
       image: {
-        src: 'https://placehold.co/1200x800.png',
+        src: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755347438/MAP_yhjce0.jpg',
         alt: 'Map placeholder showing company location',
         hint: 'map city',
       },
@@ -328,7 +328,7 @@ export const siteContent = {
       phone: '021-88099459',
       email: 'info@rasemmedical.com',
       image: {
-        src: 'https://placehold.co/1200x800.png',
+        src: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755347438/MAP_yhjce0.jpg',
         alt: 'Map placeholder showing company location',
         hint: 'map city',
       },
