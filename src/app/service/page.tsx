@@ -26,9 +26,9 @@ export default function AfterSalesPage() {
       <section className="relative -mx-4 -mt-8 sm:-mx-6 lg:-mx-8">
         <div className="relative h-64 w-full">
           <Image
-            src="https://placehold.co/1600x600.png"
-            data-ai-hint="customer service team"
-            alt="After-Sales Service"
+            src={content.hero.image.src}
+            data-ai-hint={content.hero.image.hint}
+            alt={content.hero.image.alt}
             className="object-cover"
             fill
             priority

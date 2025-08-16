@@ -76,13 +76,13 @@ export const siteContent = {
     hero: {
       en: {
         headline: 'Advanced Sterilization for Ultimate Safety',
-        subheadline: 'Rasm: Leading medical and dental equipment with global quality and reliable service',
+        subheadline: 'Rasem: Leading medical and dental equipment with global quality and reliable service',
         cta_products: 'Explore Products',
         cta_contact: 'Contact Us',
       },
       fa: {
-        headline: 'استریلیزاسیون پیشرفته برای ایمنی نهایی',
-        subheadline: 'ارائه اتوکلاوهای پیشرفته پزشکی و صنعتی، مهندسی شده برای قابلیت اطمینان و عملکرد بالا.',
+        headline: 'استریلیزاسیون پیشرفته برای ایمنی بیشتر',
+        subheadline: 'راسم ؛ ارائه اتوکلاوهای پیشرفته پزشکی و صنعتی، مهندسی شده برای قابلیت اطمینان و عملکرد بالا.',
         cta_products: 'مشاهده محصولات',
         cta_contact: 'تماس با ما',
       },
@@ -114,34 +114,34 @@ export const siteContent = {
     },
     companyHighlights: {
       en: {
-        title: 'Why Choose SterilGuard?',
+        title: 'Why Choose Rasem?',
         highlights: [
           { icon: Award, title: 'Unmatched Quality', description: 'Built with premium materials and certified to meet the highest international standards for safety and reliability.' },
-          { icon: Wrench, title: 'Expert Support', description: 'Our dedicated after-sales service team ensures your equipment runs smoothly with maintenance and repair services.' },
-          { icon: Microscope, title: 'Cutting-Edge Innovation', description: 'We continuously invest in R&D to bring you the most advanced and efficient sterilization technology available.' },
-          { icon: ShieldCheck, title: 'Proven Reliability', description: 'Trusted by hospitals, laboratories, and industries worldwide for critical sterilization applications.' },
+          { icon: Wrench, title: 'Ultimate Safety', description: 'Advanced sterilization protocols ensure your health and safety.' },
+          { icon: Microscope, title: 'Innovation & Expertise', description: 'Our expert team delivers top solutions using cutting-edge technology.' },
+          { icon: ShieldCheck, title: ' Trust & Experience', description: 'Years of experience and customer satisfaction build your confidence in us.' },
         ],
       },
       fa: {
-        title: 'چرا استریل‌گارد را انتخاب کنید؟',
+        title: 'چرا راسم را انتخاب کنید؟',
         highlights: [
-          { icon: Award, title: 'کیفیت بی‌نظیر', description: 'ساخته شده با مواد اولیه درجه یک و دارای گواهینامه برای مطابقت با بالاترین استانداردهای بین‌المللی ایمنی و قابلیت اطمینان.' },
-          { icon: Wrench, title: 'پشتیبانی متخصص', description: 'تیم خدمات پس از فروش متعهد ما با خدمات نگهداری و تعمیر، عملکرد روان تجهیزات شما را تضمین می‌کند.' },
-          { icon: Microscope, title: 'نوآوری پیشرفته', description: 'ما به طور مداوم در تحقیق و توسعه سرمایه‌گذاری می‌کنیم تا پیشرفته‌ترین و کارآمدترین فناوری استریلیزاسیون را به شما ارائه دهیم.' },
-          { icon: ShieldCheck, title: 'قابلیت اطمینان اثبات شده', description: 'مورد اعتماد بیمارستان‌ها، آزمایشگاه‌ها و صنایع در سراسر جهان برای کاربردهای حیاتی استریلیزاسیون.' },
+          { icon: Award, title: 'کیفیت بی‌نظیر', description: 'محصولات ما با استانداردهای بالا استریلیزه و کنترل می‌شوند.' },
+          { icon: Wrench, title: 'ایمنی مطلق', description: 'پروتکل‌های پیشرفته استریلیزاسیون سلامت شما را تضمین می‌کنند.' },
+          { icon: Microscope, title: 'نوآوری و تخصص', description: 'تیم متخصص ما با تکنولوژی روز، بهترین راهکارها را ارائه می‌دهد.' },
+          { icon: ShieldCheck, title: 'اعتماد و تجربه', description: 'سال‌ها تجربه و رضایت مشتریان پشتوانه اعتماد شماست.' },
         ],
       },
     },
     homeCta: {
       en: {
-        title: 'Ready to Elevate Your Standards?',
+        title: 'Do you need more help choosing?',
         description: 'Our team is here to help you find the perfect sterilization solution for your needs. Contact us today for a consultation or a quote.',
         buttonText: 'Contact Us Now'
       },
       fa: {
-        title: 'آماده ارتقای استانداردهای خود هستید؟',
+        title: 'نیاز به کمک بیشتری برای انتخاب دارید؟',
         description: 'تیم ما آماده است تا به شما در یافتن بهترین راه‌حل استریلیزاسیون برای نیازهایتان کمک کند. برای مشاوره یا دریافت پیش‌فاکتور همین امروز با ما تماس بگیرید.',
-        buttonText: 'اکنون تماس بگیرید'
+        buttonText: 'درخواست مشاوره رایگان'
       }
     },
     socialSection: {
@@ -176,40 +176,47 @@ export const siteContent = {
   },
   about: {
     en: {
-        title: 'About SterilGuard Solutions',
-        historyTitle: 'Our History',
-        historyText: 'Founded in 1998, SterilGuard Solutions has grown from a small workshop into a leading manufacturer of sterilization autoclaves. Our journey is one of innovation, dedication to quality, and a relentless pursuit of customer satisfaction. We have consistently pushed the boundaries of technology to deliver reliable and efficient sterilization solutions for medical and industrial applications.',
-        missionTitle: 'Our Mission & Vision',
-        missionText: 'Our mission is to safeguard health and ensure safety by providing state-of-the-art sterilization technology. We envision a world where every medical instrument and industrial component is perfectly sterile, eliminating risks and enhancing outcomes. We are committed to sustainability, ethical practices, and continuous improvement in all aspects of our business.',
-        achievementsTitle: 'Certifications & Achievements',
-        achievements: [
-          'ISO 13485:2016 Certified',
-          'CE Marking for Medical Devices',
-          'ASME Boiler and Pressure Vessel Code',
-          'Good Manufacturing Practice (GMP) Compliant',
-          '2022 Innovation in Sterilization Award',
-        ],
+      title: 'About Rasem Solutions',
+      historyTitle: 'Our History',
+      historyText: 'Rasm Company was founded in 2005 and has been active in providing medical and dental equipment since its inception. With a focus on quality and after-sales service, the company has established itself as a trusted supplier in Iran.Over the years, Rasm has expanded its product range to meet the needs of healthcare and dental centers effectively. The company aims to provide innovative solutions and reliable support to its clients.',
+      missionTitle: 'Our Mission & Vision',
+      missionText: 'Mission: To provide high-quality medical and dental equipment with professional after-sales service, enhancing the experience of healthcare centers and improving community health. Vision: To become the leading and most trusted supplier of medical and dental equipment in Iran through innovation, product diversity, and distinguished services.',
+      achievementsTitle: 'Certifications & Achievements',
+      achievements: [
+        'ISO 13485:2016 Certified',
+        'CE Marking for Medical Devices',
+        'ASME Boiler and Pressure Vessel Code',
+        'Good Manufacturing Practice (GMP) Compliant',
+        '2022 Innovation in Sterilization Award',
+      ],
     },
     fa: {
-        title: 'درباره استریل‌گارد سولوشنز',
-        historyTitle: 'تاریخچه ما',
-        historyText: 'شرکت استریل‌گارد سولوشنز که در سال ۱۳۷۷ تأسیس شد، از یک کارگاه کوچک به یک تولیدکننده پیشرو در زمینه اتوکلاوهای استریلیزاسیون تبدیل شده است. سفر ما داستانی از نوآوری، تعهد به کیفیت و پیگیری بی‌وقفه رضایت مشتری است. ما همواره مرزهای فناوری را برای ارائه راه‌حل‌های استریلیزاسیون قابل اعتماد و کارآمد برای کاربردهای پزشکی و صنعتی جابجا کرده‌ایم.',
-        missionTitle: 'مأموریت و چشم‌انداز ما',
-        missionText: 'مأموریت ما حفاظت از سلامت و تضمین ایمنی با ارائه فناوری استریلیزاسیون پیشرفته است. ما جهانی را متصوریم که در آن هر ابزار پزشکی و قطعه صنعتی کاملاً استریل باشد، خطرات را از بین ببرد و نتایج را بهبود بخشد. ما به پایداری، شیوه‌های اخلاقی و بهبود مستمر در تمام جنبه‌های کسب‌وکار خود متعهد هستیم.',
-        achievementsTitle: 'گواهینامه‌ها و دستاوردها',
-        achievements: [
-          'دارای گواهینامه ISO 13485:2016',
-          'نشان CE برای تجهیزات پزشکی',
-          'کد دیگ بخار و مخازن تحت فشار ASME',
-          'مطابق با اصول تولید خوب (GMP)',
-          'جایزه نوآوری در استریلیزاسیون ۲۰۲۲',
-        ],
+      title: 'درباره راسِم',
+      historyTitle: 'تاریخچه ما',
+      historyText: 'شرکت راسم در سال 2005 تأسیس شد و از همان ابتدا در زمینه تأمین تجهیزات پزشکی و دندانپزشکی فعالیت داشته است. این شرکت با تمرکز بر کیفیت و خدمات پس از فروش، توانسته جایگاه خود را به عنوان یکی از تأمین‌کنندگان معتبر در ایران تثبیت کندبا گذشت سال‌ها، راسم توانسته تنوع محصولات خود را گسترش دهد و نیازهای مراکز درمانی و دندانپزشکی را به بهترین شکل پاسخ دهد. هدف این شرکت ارائه راهکارهای نوین و پشتیبانی مطمئن به مشتریان است',
+      missionTitle: 'مأموریت و چشم‌انداز ما',
+      missionText: 'ماموریت: ارائه تجهیزات پزشکی و دندانپزشکی باکیفیت همراه با خدمات پس از فروش حرفه‌ای برای بهبود تجربه مراکز درمانی و ارتقای سطح سلامت جامعه. چشم‌انداز: تبدیل شدن به پیشروترین و معتبرترین تأمین‌کننده تجهیزات پزشکی و دندانپزشکی در ایران با نوآوری، تنوع محصولات و خدمات متمایز.',
+      achievementsTitle: 'گواهینامه‌ها و دستاوردها',
+      achievements: [
+        'دارای گواهینامه ISO 13485:2016',
+        'نشان CE برای تجهیزات پزشکی',
+        'کد دیگ بخار و مخازن تحت فشار ASME',
+        'مطابق با اصول تولید خوب (GMP)',
+        'جایزه نوآوری در استریلیزاسیون ۲۰۲۲',
+      ],
     }
   },
   afterSales: {
     en: {
       title: 'After-Sales Services',
       intro: 'The After-Sales and Technical Service Department aims to meet the needs of the medical community and healthcare centers by providing comprehensive services for all our devices, delivered by experienced and specialized personnel.',
+      hero: {
+        image: {
+          src: 'https://placehold.co/1600x600.png',
+          alt: 'After-Sales Service',
+          hint: 'customer service team',
+        },
+      },
       services: [
         {
           icon: BookUser,
@@ -251,6 +258,13 @@ export const siteContent = {
     fa: {
       title: 'خدمات پس از فروش',
       intro: 'واحد خدمات پس از فروش و خدمات فنی با هدف تامین نیازهای جامعه محترم پزشکی و مراکز درمانی و بهداشتی و در جهت تکمیل فرایند فروش، خدمات همه جانبه خود را برای کلیه دستگاه‌ها و تجهیزات ارائه می‌نماید.',
+      hero: {
+        image: {
+          src: 'https://placehold.co/1600x600.png',
+          alt: 'خدمات پس از فروش',
+          hint: 'customer service team',
+        },
+      },
       services: [
         {
           icon: BookUser,
@@ -292,22 +306,22 @@ export const siteContent = {
   },
   contact: {
     en: {
-        title: 'Contact Us',
-        description: 'Get in touch with us for sales inquiries, support, or any other questions. We are here to help you.',
-        formTitle: 'Send us a Message',
-        contactInfo: 'Contact Information',
-        address: '123 Industrial Ave, Tech City, 14567, Iran',
-        phone: '+98 21 8888 8888',
-        email: 'info@sterilguardsolutions.com'
+      title: 'Contact Us',
+      description: 'Get in touch with us for sales inquiries, support, or any other questions. We are here to help you.',
+      formTitle: 'Send us a Message',
+      contactInfo: 'Contact Information',
+      address: '123 Industrial Ave, Tech City, 14567, Iran',
+      phone: '+98 21 8888 8888',
+      email: 'info@sterilguardsolutions.com'
     },
     fa: {
-        title: 'تماس با ما',
-        description: 'برای سوالات فروش، پشتیبانی یا هر سوال دیگری با ما در تماس باشید. ما اینجا هستیم تا به شما کمک کنیم.',
-        formTitle: 'برای ما پیام ارسال کنید',
-        contactInfo: 'اطلاعات تماس',
-        address: 'خیابان صنعتی ۱۲۳، شهرک فناوری، ۱۴۵۶۷، ایران',
-        phone: '۸۸۸۸ ۸۸۸۸ - ۰۲۱',
-        email: 'info@sterilguardsolutions.com'
+      title: 'تماس با ما',
+      description: 'برای سوالات فروش، پشتیبانی یا هر سوال دیگری با ما در تماس باشید. ما اینجا هستیم تا به شما کمک کنیم.',
+      formTitle: 'برای ما پیام ارسال کنید',
+      contactInfo: 'اطلاعات تماس',
+      address: 'خیابان صنعتی ۱۲۳، شهرک فناوری، ۱۴۵۶۷، ایران',
+      phone: '۸۸۸۸ ۸۸۸۸ - ۰۲۱',
+      email: 'info@sterilguardsolutions.com'
     }
   },
   products: {
@@ -322,7 +336,7 @@ export const siteContent = {
           image: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755077666/Onyx_hhkspz.jpg',
           hint: 'autoclave product',
           features: [
-            { title: "High-power vacuum pump", description: "(Pre Vacuum by fractional method – Post Vacuum)"},
+            { title: "High-power vacuum pump", description: "(Pre Vacuum by fractional method – Post Vacuum)" },
             { title: "Dual Head technology", description: "for extended vacuum pump lifespan" },
             { title: "Three-stage incremental vacuum creation", description: "up to 0.9 bar" },
             { title: "Elegant and ergonomic design" },
@@ -352,20 +366,66 @@ export const siteContent = {
         },
         {
           id: '2',
-          name: 'Product Model SG-200',
-          description: `This is a detailed description for Product Model SG-200.
+          name: 'AUTOCLAVE Onyx 7.0',
+          description: `This is a detailed description for Onyx 7.0.
 It is designed for maximum efficiency and reliability.
 It also meets all the required safety standards.`,
-          image: 'https://placehold.co/800x600.png',
+
+          image: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755341905/OnixB_5_0_xshnrl.jpg',
           hint: 'autoclave product',
+             features: [
+            { title: "Powerful Vacuum Pump", description: "(Pre Vacuum by fractional method – Post Vacuum)" },
+            { title: "Dual Head Technology", description: "For extended vacuum pump lifespan" },
+            { title: "Three-stage Vacuum Creation", description: "Up to -0.9 bar" },
+            { title: "Elegant and Ergonomic Design" },
+            { title: "Door Lock for Enhanced Safety", description: "(Dynamic, Electromagnetic, and Electronic)" },
+            { title: "7 Working Cycles & 2 Test Cycles", description: "Includes: 134°C (Wrapped & Unwrapped), 121°C (Wrapped & Unwrapped), Fast 134, Flash 134, Safety 134, Prion, Prion Fast, Bowie & Dick, Helix, and Vacuum Test" },
+            { title: "Complete Drying System", description: "Using vacuum pump and double-layer radiator" },
+            { title: "Manual & Automatic Water Filling", description: "Direct connection to tap water via deionizer system" },
+            { title: "Available in 22L and 24L Models", description: "Suitable for hospitals and clinics" },
+            { title: "SD Card Slot", description: "For documentation and device updates" },
+            { title: "Auto Test System", description: "For automatic testing of all components during operation" },
+            { title: "Unattended Operation Capability" },
+            { title: "Rapid Chamber Heating", description: "Immediately after powering on for reduced preparation time" },
+            { title: "Operator Identification System", description: "Using username and password" },
+            { title: "Very Low Power Consumption" },
+            { title: "New Cooling System", description: "With double-layer radiator" },
+            { title: "Advanced Microprocessor System" },
+            { title: "Automatic Waste Water Tank Drainage" },
+            { title: "7 kg Capacity" }
+             ]
+          
         },
         {
           id: '3',
-          name: 'Product Model SG-300',
-          description: 'This is a detailed description for Product Model SG-300. It is designed for maximum efficiency and reliability, meeting all the required safety standards.',
-          image: 'https://placehold.co/800x600.png',
+          name: 'Onyx 5.0',
+          description: 'This is a detailed description for Onyx 5.0. It is designed for maximum efficiency and reliability, meeting all the required safety standards.',
+          image: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755342098/OnixB_5_0_1_crx87r.jpg',
           hint: 'autoclave product',
+          features: [
+            { title: "Powerful Vacuum Pump", description: "(Pre Vacuum by fractional method – Post Vacuum)" },
+            { title: "Dual Head Technology", description: "For extended vacuum pump lifespan" },
+            { title: "Three-stage Vacuum Creation", description: "Up to -0.9 bar" },
+            { title: "Elegant and Ergonomic Design" },
+            { title: "Door Lock for Enhanced Safety", description: "(Dynamic, Electromagnetic, and Electronic)" },
+            { title: "7 Working Cycles & 2 Test Cycles", description: "Includes: 134°C (Wrapped & Unwrapped), 121°C (Wrapped & Unwrapped), Fast 134, Flash 134, Safety 134, Prion, Prion Fast, Bowie & Dick, Helix, and Vacuum Test" },
+            { title: "Complete Drying System", description: "Using vacuum pump and double-layer radiator" },
+            { title: "Manual & Automatic Water Filling", description: "Direct connection to tap water via deionizer system" },
+            { title: "Available in 22L and 24L Models", description: "Suitable for hospitals and clinics" },
+            { title: "SD Card Slot", description: "For documentation and device updates" },
+            { title: "Auto Test System", description: "For automatic testing of all components during operation" },
+            { title: "Unattended Operation Capability" },
+            { title: "Rapid Chamber Heating", description: "Immediately after powering on for reduced preparation time" },
+            { title: "Operator Identification System", description: "Using username and password" },
+            { title: "Very Low Power Consumption" },
+            { title: "New Cooling System", description: "With double-layer radiator" },
+            { title: "Advanced Microprocessor System" },
+            { title: "Automatic Waste Water Tank Drainage" },
+            { title: "5 kg Capacity" }
+          ]
+          
         },
+        /*
         {
           id: '4',
           name: 'Product Model SG-400',
@@ -415,6 +475,7 @@ It also meets all the required safety standards.`,
           image: 'https://placehold.co/800x600.png',
           hint: 'autoclave product',
         },
+        */
       ],
     },
     fa: {
@@ -428,7 +489,7 @@ It also meets all the required safety standards.`,
           image: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755077666/Onyx_hhkspz.jpg',
           hint: 'autoclave product',
           features: [
-            { title: "پمپ وکیوم قدرتمند", description: "(Pre Vacuum به روش کسری – Post Vacuum)"},
+            { title: "پمپ وکیوم قدرتمند", description: "(Pre Vacuum به روش کسری – Post Vacuum)" },
             { title: "تکنولوژی Dual Head", description: "برای افزایش طول عمر پمپ وکیوم" },
             { title: "ایجاد وکیوم به صورت سه مرحله‌ای", description: "تا 0.9- بار" },
             { title: "طراحی زیبا و ارگونومیک" },
@@ -464,14 +525,59 @@ It also meets all the required safety standards.`,
 همچنین تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.`,
           image: 'https://placehold.co/800x600.png',
           hint: 'autoclave product',
+          features: [
+            { title: "پمپ وکیوم بسیار قوی", description: "(Pre Vacuum به روش کسری – Post Vacuum)" },
+            { title: "تکنولوژی Dual Head", description: "برای افزایش طول عمر پمپ وکیوم" },
+            { title: "ایجاد خلا سه مرحله‌ای", description: "تا فشار 0.9- بار" },
+            { title: "طراحی زیبا و ارگونومیک" },
+            { title: "قفل درب برای ایمنی بیشتر", description: "(دینامیکی، الکترومغناطیسی و الکترونیکی)" },
+            { title: "۷ سیکل کاری و ۲ سیکل تست", description: "شامل: 134 درجه (با و بدون پوشش)، 121 درجه (با و بدون پوشش)، Fast 134، Flash 134، Safety 134، Prion، Prion Fast، تست Bowie & Dick، Helix و Vacuum" },
+            { title: "سیستم خشک‌کن کامل", description: "با استفاده از پمپ وکیوم و رادیاتور دو جداره" },
+            { title: "آبگیری دستی و اتوماتیک", description: "از طریق اتصال مستقیم به آب شهری با سیستم دیونایزر" },
+            { title: "موجود در مدل‌های 22 و 24 لیتری", description: "مناسب برای بیمارستان‌ها و کلینیک‌ها" },
+            { title: "اسلات کارت SD", description: "برای مستندسازی و به‌روزرسانی دستگاه" },
+            { title: "سیستم Auto Test", description: "برای تست خودکار تمام قسمت‌ها حین کار" },
+            { title: "قابلیت کار بدون حضور اپراتور" },
+            { title: "گرم شدن سریع چمبر", description: "بلافاصله پس از روشن شدن برای کاهش زمان آماده‌سازی" },
+            { title: "سیستم شناسایی اپراتور", description: "با نام کاربری و رمز عبور" },
+            { title: "مصرف برق بسیار پایین" },
+            { title: "سیستم خنک‌کننده جدید", description: "با رادیاتور دو جداره" },
+            { title: "سیستم میکروپروسسوری پیشرفته" },
+            { title: "تخلیه خودکار مخزن آب کثیف" },
+            { title: "ظرفیت 7 کیلوگرم" }
+          ]
+          
         },
         {
           id: '3',
-          name: 'محصول مدل SG-300',
+          name: 'اتوکلاو Onyx 5.0',
           description: 'این توضیحات دقیقی برای محصول مدل SG-300 است. این دستگاه برای حداکثر کارایی و قابلیت اطمینان طراحی شده و تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.',
-          image: 'https://placehold.co/800x600.png',
+          image: 'https://res.cloudinary.com/dkkojzlr3/image/upload/v1755342098/OnixB_5_0_1_crx87r.jpg',
           hint: 'autoclave product',
+          features: [
+            { title: "پمپ وکیوم بسیار قوی", description: "(Pre Vacuum به روش کسری – Post Vacuum)" },
+            { title: "تکنولوژی Dual Head", description: "برای افزایش طول عمر پمپ وکیوم" },
+            { title: "ایجاد وکیوم به صورت سه مرحله‌ای", description: "تا 0.9- بار" },
+            { title: "طراحی زیبا و ارگونومیک" },
+            { title: "قفل درب برای ایمنی بیشتر", description: "(دینامیکی، الکترومغناطیسی و الکترونیکی)" },
+            { title: "هفت سیکل کاری و دو سیکل تست", description: "شامل: 134°C (با پوشش و بدون پوشش)، 121°C (با پوشش و بدون پوشش)، Fast 134، Flash 134، Safety 134، Prion، Prion Fast، Bowie & Dick، Helix و Vacuum Test" },
+            { title: "سیستم خشک‌کن کامل", description: "با استفاده از پمپ وکیوم و رادیاتور دولایه" },
+            { title: "آبگیری دستی و اتوماتیک", description: "اتصال مستقیم به آب شهری با سیستم دیونایزر" },
+            { title: "موجود در مدل‌های 22 و 24 لیتری", description: "مناسب برای بیمارستان‌ها و کلینیک‌ها" },
+            { title: "اسلات کارت SD", description: "برای مستندسازی و به‌روزرسانی دستگاه" },
+            { title: "سیستم Auto Test", description: "برای تست خودکار تمام قطعات حین کار" },
+            { title: "قابلیت کار بدون حضور اپراتور" },
+            { title: "گرم شدن چمبر بلافاصله پس از روشن شدن", description: "کاهش زمان آماده‌سازی" },
+            { title: "سیستم شناسایی اپراتور", description: "با نام کاربری و رمز عبور" },
+            { title: "مصرف برق بسیار پایین" },
+            { title: "سیستم خنک‌کننده جدید", description: "با رادیاتور دولایه" },
+            { title: "سیستم میکروپروسسوری پیشرفته" },
+            { title: "تخلیه خودکار مخزن آب کثیف" },
+            { title: "ظرفیت 5 کیلوگرم" }
+          ]
+          
         },
+        /*
         {
           id: '4',
           name: 'محصول مدل SG-400',
@@ -520,8 +626,9 @@ It also meets all the required safety standards.`,
           description: 'این توضیحات دقیقی برای محصول مدل SG-1000 است. این دستگاه برای حداکثر کارایی و قابلیت اطمینان طراحی شده و تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.',
           image: 'https://placehold.co/800x600.png',
           hint: 'autoclave product',
-        },
+        },*/
       ],
+      
     },
   }
 };
