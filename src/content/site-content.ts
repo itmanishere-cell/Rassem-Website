@@ -529,11 +529,11 @@ It also meets all the required safety standards.`,
         },
         {
           id: '2',
-          name: 'محصول مدل SG-200',
-          description: `این توضیحات دقیقی برای محصول مدل SG-200 است.
+          name: 'اتوکلاو اونیکس 7.۰',
+          description: `این توضیحات دقیقی برای محصول مدل اتوکلاو اونیکس 7.۰ است.
 این دستگاه برای حداکثر کارایی و قابلیت اطمینان طراحی شده است.
 همچنین تمام استانداردهای ایمنی مورد نیاز را برآورده می‌کند.`,
-          image: 'https://placehold.co/800x600.png',
+          image: 'https://res.cloudinary.com/do5c49tin/image/upload/v1755077666/Onyx_hhkspz.jpg',
           hint: 'autoclave product',
           features: [
             { title: "پمپ وکیوم بسیار قوی", description: "(Pre Vacuum به روش کسری – Post Vacuum)" },
