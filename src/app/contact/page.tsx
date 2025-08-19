@@ -1,12 +1,35 @@
+
 'use client'
 
-import { ContactForm } from '@/components/contact/contact-form';
 import { Map } from '@/components/contact/map';
 import { useLanguage } from '@/context/language-context';
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { siteContent } from '@/content/site-content';
 
 const translations = siteContent.contact;
+
+function EmbeddedContactForm() {
+  return (
+    <div className="rounded-3xl overflow-hidden mt-8">
+      <iframe
+        onLoad={(e) => {
+          if (typeof parent !== 'undefined') {
+              parent.scrollTo(0, 0);
+          }
+        }}
+        height="550"
+        allowtransparency="true"
+        frameBorder="0"
+        scrolling="yes"
+        style={{ width: '100%', border: 'none' }}
+        src="https://arvand.formaloo.co/hms835"
+        id="formalooIframe"
+        title="Contact Form"
+      ></iframe>
+    </div>
+  );
+}
+
 
 export default function ContactPage() {
     const { language } = useLanguage();
@@ -19,7 +42,12 @@ export default function ContactPage() {
                 <p className="mt-4 text-lg text-muted-foreground">{content.description}</p>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <div className="w-full">
+                
+                <EmbeddedContactForm />
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start pt-8">
                 <div className="space-y-8">
                     <h2 className="text-2xl font-semibold text-primary">{content.contactInfo}</h2>
                     <div className="space-y-4 text-lg">
@@ -36,14 +64,10 @@ export default function ContactPage() {
                             <a href={`mailto:${translations.en.email}`} className="hover:text-accent transition-colors">{content.email}</a>
                         </div>
                     </div>
-                     <div className="mt-8">
-                        <Map />
-                    </div>
                 </div>
 
-                 <div className="p-8 bg-card rounded-lg shadow-lg">
-                    <h2 className="text-2xl font-semibold text-primary mb-6">{content.formTitle}</h2>
-                    <ContactForm />
+                <div className="w-full">
+                    <Map />
                 </div>
             </div>
         </div>
