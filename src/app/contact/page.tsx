@@ -43,9 +43,7 @@ export default function ContactPage() {
             </div>
 
             <div className="w-full">
-                <div className="text-center mb-6">
-                  <h2 className="text-2xl font-semibold text-primary">{content.formTitle}</h2>
-                </div>
+                
                 <EmbeddedContactForm />
             </div>
 
