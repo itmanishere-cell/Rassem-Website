@@ -1,12 +1,32 @@
 'use client'
 
-import { ContactForm } from '@/components/contact/contact-form';
 import { Map } from '@/components/contact/map';
 import { useLanguage } from '@/context/language-context';
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { siteContent } from '@/content/site-content';
 
 const translations = siteContent.contact;
+
+function EmbeddedContactForm() {
+  return (
+    <iframe
+      onLoad={(e) => {
+        if (typeof parent !== 'undefined') {
+            parent.scrollTo(0, 0);
+        }
+      }}
+      height="750"
+      allowTransparency={true}
+      frameBorder="0"
+      scrolling="yes"
+      style={{ width: '100%', border: 'none' }}
+      src="https://arvand.formaloo.co/j2zdaq"
+      id="formalooIframe"
+      title="Contact Form"
+    ></iframe>
+  );
+}
+
 
 export default function ContactPage() {
     const { language } = useLanguage();
@@ -43,7 +63,7 @@ export default function ContactPage() {
 
                  <div className="p-8 bg-card rounded-lg shadow-lg">
                     <h2 className="text-2xl font-semibold text-primary mb-6">{content.formTitle}</h2>
-                    <ContactForm />
+                    <EmbeddedContactForm />
                 </div>
             </div>
         </div>
