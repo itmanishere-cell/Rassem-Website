@@ -1,9 +1,11 @@
+
 'use client'
 
 import { Map } from '@/components/contact/map';
 import { useLanguage } from '@/context/language-context';
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { siteContent } from '@/content/site-content';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const translations = siteContent.contact;
 
@@ -39,7 +41,16 @@ export default function ContactPage() {
                 <p className="mt-4 text-lg text-muted-foreground">{content.description}</p>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+            <Card className="shadow-lg">
+                <CardHeader>
+                    <CardTitle className="text-2xl font-semibold text-primary text-center">{content.formTitle}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                    <EmbeddedContactForm />
+                </CardContent>
+            </Card>
+
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start pt-8">
                 <div className="space-y-8">
                     <h2 className="text-2xl font-semibold text-primary">{content.contactInfo}</h2>
                     <div className="space-y-4 text-lg">
@@ -56,14 +67,10 @@ export default function ContactPage() {
                             <a href={`mailto:${translations.en.email}`} className="hover:text-accent transition-colors">{content.email}</a>
                         </div>
                     </div>
-                     <div className="mt-8">
-                        <Map />
-                    </div>
                 </div>
 
-                 <div className="p-8 bg-card rounded-lg shadow-lg">
-                    <h2 className="text-2xl font-semibold text-primary mb-6">{content.formTitle}</h2>
-                    <EmbeddedContactForm />
+                <div className="w-full">
+                    <Map />
                 </div>
             </div>
         </div>
