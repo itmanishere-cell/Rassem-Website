@@ -10,7 +10,7 @@ const translations = siteContent.contact;
 
 function EmbeddedContactForm() {
   return (
-    <div className="rounded-lg overflow-hidden mt-8">
+    <div className="rounded-3xl overflow-hidden mt-8">
       <iframe
         onLoad={(e) => {
           if (typeof parent !== 'undefined') {
