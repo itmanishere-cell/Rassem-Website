@@ -10,21 +10,23 @@ const translations = siteContent.contact;
 
 function EmbeddedContactForm() {
   return (
-    <iframe
-      onLoad={(e) => {
-        if (typeof parent !== 'undefined') {
-            parent.scrollTo(0, 0);
-        }
-      }}
-      height="500"
-      allowTransparency={true}
-      frameBorder="0"
-      scrolling="yes"
-      style={{ width: '100%', border: 'none' }}
-      src="https://arvand.formaloo.co/hms835"
-      id="formalooIframe"
-      title="Contact Form"
-    ></iframe>
+    <div className="rounded-lg overflow-hidden mt-8">
+      <iframe
+        onLoad={(e) => {
+          if (typeof parent !== 'undefined') {
+              parent.scrollTo(0, 0);
+          }
+        }}
+        height="550"
+        allowTransparency={true}
+        frameBorder="0"
+        scrolling="yes"
+        style={{ width: '100%', border: 'none' }}
+        src="https://arvand.formaloo.co/hms835"
+        id="formalooIframe"
+        title="Contact Form"
+      ></iframe>
+    </div>
   );
 }
 
