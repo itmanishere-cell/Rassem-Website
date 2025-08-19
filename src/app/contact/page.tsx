@@ -17,12 +17,12 @@ function EmbeddedContactForm() {
             parent.scrollTo(0, 0);
         }
       }}
-      height="750"
+      height="500"
       allowTransparency={true}
       frameBorder="0"
       scrolling="yes"
       style={{ width: '100%', border: 'none' }}
-      src="https://arvand.formaloo.co/j2zdaq"
+      src="https://arvand.formaloo.co/hms835"
       id="formalooIframe"
       title="Contact Form"
     ></iframe>
@@ -41,7 +41,7 @@ export default function ContactPage() {
                 <p className="mt-4 text-lg text-muted-foreground">{content.description}</p>
             </div>
 
-            <Card className="shadow-lg">
+            <Card className="shadow-lg w-full">
                 <CardHeader>
                     <CardTitle className="text-2xl font-semibold text-primary text-center">{content.formTitle}</CardTitle>
                 </CardHeader>
