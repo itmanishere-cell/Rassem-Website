@@ -5,7 +5,6 @@ import { Map } from '@/components/contact/map';
 import { useLanguage } from '@/context/language-context';
 import { Phone, Mail, MapPin } from 'lucide-react';
 import { siteContent } from '@/content/site-content';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const translations = siteContent.contact;
 
@@ -41,14 +40,12 @@ export default function ContactPage() {
                 <p className="mt-4 text-lg text-muted-foreground">{content.description}</p>
             </div>
 
-            <Card className="shadow-lg w-full">
-                <CardHeader>
-                    <CardTitle className="text-2xl font-semibold text-primary text-center">{content.formTitle}</CardTitle>
-                </CardHeader>
-                <CardContent>
-                    <EmbeddedContactForm />
-                </CardContent>
-            </Card>
+            <div className="w-full">
+                <div className="text-center mb-6">
+                  <h2 className="text-2xl font-semibold text-primary">{content.formTitle}</h2>
+                </div>
+                <EmbeddedContactForm />
+            </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start pt-8">
                 <div className="space-y-8">
