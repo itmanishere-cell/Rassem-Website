@@ -18,7 +18,7 @@ function EmbeddedContactForm() {
           }
         }}
         height="550"
-        allowTransparency={true}
+        allowtransparency="true"
         frameBorder="0"
         scrolling="yes"
         style={{ width: '100%', border: 'none' }}
